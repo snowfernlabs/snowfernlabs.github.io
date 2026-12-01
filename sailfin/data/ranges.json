@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30",
+ "built": "2026-12-01",
  "vetted": [
   "WA"
  ],
@@ -4653,9 +4653,6 @@
     "AK",
     "BC",
     "CA",
-    "CT",
-    "MD",
-    "NJ",
     "OR",
     "WA"
    ]
@@ -13958,7 +13955,6 @@
     "VA"
    ],
    "gbifRegions": [
-    "AR",
     "CT",
     "MA",
     "MD",
@@ -13975,7 +13971,6 @@
     "WV"
    ],
    "regions": [
-    "AR",
     "CT",
     "MA",
     "MD",
@@ -22397,7 +22392,8 @@
    "regions": [
     "CO",
     "ID",
-    "MT"
+    "MT",
+    "NV"
    ]
   },
   "gila-trout": {
@@ -25898,7 +25894,8 @@
    "gbifRegions": [],
    "regions": [
     "DE",
-    "FL"
+    "FL",
+    "NJ"
    ]
   },
   "sand-perch": {
