@@ -38598,6 +38598,7669 @@
     "QC",
     "YT"
    ]
+  },
+  "pacific-sand-lance": {
+   "sci": "Ammodytes hexapterus",
+   "gbifKey": 2389997,
+   "gbifName": "Ammodytes personatus Girard, 1856",
+   "records": 7857,
+   "counts": {
+    "AK": 6241,
+    "BC": 7509,
+    "CA": 5,
+    "OR": 11,
+    "WA": 222
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "highland-stoneroller": {
+   "sci": "Campostoma spadiceum",
+   "gbifKey": 7620711,
+   "gbifName": "Campostoma spadiceum (Girard, 1856)",
+   "records": 1235,
+   "counts": {
+    "AR": 331,
+    "KS": 2,
+    "OK": 869,
+    "TX": 27
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AR",
+    "OK"
+   ],
+   "regions": [
+    "AR",
+    "OK"
+   ]
+  },
+  "banded-pygmy-sunfish": {
+   "sci": "Elassoma zonatum",
+   "gbifKey": 2380530,
+   "gbifName": "Elassoma zonatum Jordan, 1877",
+   "records": 3526,
+   "counts": {
+    "AL": 705,
+    "AR": 101,
+    "FL": 262,
+    "GA": 72,
+    "IL": 90,
+    "KY": 61,
+    "LA": 335,
+    "MO": 40,
+    "MS": 404,
+    "NC": 298,
+    "OK": 164,
+    "SC": 156,
+    "TN": 37,
+    "TX": 673
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IL",
+    "KY",
+    "LA",
+    "MO",
+    "MS",
+    "NC",
+    "OK",
+    "SC",
+    "TN",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MO",
+    "MS",
+    "NC",
+    "OK",
+    "SC",
+    "TN",
+    "TX"
+   ]
+  },
+  "rock-prickleback": {
+   "sci": "Xiphister mucosus",
+   "gbifKey": 2394809,
+   "gbifName": "Xiphister mucosus (Girard, 1858)",
+   "records": 372,
+   "counts": {
+    "AK": 34,
+    "BC": 127,
+    "CA": 153,
+    "OR": 4,
+    "WA": 85
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "pacific-lamprey": {
+   "sci": "Entosphenus tridentatus",
+   "gbifKey": 2421422,
+   "gbifName": "Entosphenus tridentatus (Richardson, 1836)",
+   "records": 1259,
+   "counts": {
+    "AK": 83,
+    "BC": 488,
+    "CA": 251,
+    "ID": 11,
+    "OR": 347,
+    "WA": 383
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "ID",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "ID",
+    "OR",
+    "WA"
+   ]
+  },
+  "plainfin-midshipman": {
+   "sci": "Porichthys notatus",
+   "gbifKey": 2350817,
+   "gbifName": "Porichthys notatus Girard, 1854",
+   "records": 77970,
+   "counts": {
+    "AK": 8,
+    "BC": 4137,
+    "CA": 73168,
+    "OR": 720,
+    "WA": 3773
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "bay-pipefish": {
+   "sci": "Syngnathus leptorhynchus",
+   "gbifKey": 2332938,
+   "gbifName": "Syngnathus leptorhynchus Girard, 1854",
+   "records": 939,
+   "counts": {
+    "AK": 28,
+    "BC": 401,
+    "CA": 242,
+    "OR": 13,
+    "WA": 341
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "speckled-sanddab": {
+   "sci": "Citharichthys stigmaeus",
+   "gbifKey": 2408737,
+   "gbifName": "Citharichthys stigmaeus Jordan & Gilbert, 1882",
+   "records": 80744,
+   "counts": {
+    "AK": 423,
+    "BC": 1275,
+    "CA": 78683,
+    "OR": 819,
+    "WA": 706
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "slender-sole": {
+   "sci": "Lyopsetta exilis",
+   "gbifKey": 2409226,
+   "gbifName": "Lyopsetta exilis (Jordan & Gilbert, 1880)",
+   "records": 44877,
+   "counts": {
+    "AK": 8885,
+    "BC": 38845,
+    "CA": 3808,
+    "OR": 2048,
+    "WA": 9843
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "deepsea-sole": {
+   "sci": "Microstomus bathybius",
+   "gbifKey": 2409323,
+   "gbifName": "Microstomus bathybius (Gilbert, 1890)",
+   "records": 1387,
+   "counts": {
+    "AK": 532,
+    "BC": 319,
+    "CA": 374,
+    "OR": 379,
+    "WA": 35
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "c-o-sole": {
+   "sci": "Pleuronichthys coenosus",
+   "gbifKey": 2409249,
+   "gbifName": "Pleuronichthys coenosus Girard, 1854",
+   "records": 72507,
+   "counts": {
+    "AK": 54,
+    "BC": 324,
+    "CA": 71563,
+    "OR": 722,
+    "WA": 270
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "pacific-saury": {
+   "sci": "Cololabis saira",
+   "gbifKey": 2369261,
+   "gbifName": "Cololabis saira (Brevoort, 1856)",
+   "records": 9447,
+   "counts": {
+    "AK": 35,
+    "BC": 3800,
+    "CA": 4610,
+    "HI": 2,
+    "OR": 162,
+    "WA": 267
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "kelp-perch": {
+   "sci": "Brachyistius frenatus",
+   "gbifKey": 2389277,
+   "gbifName": "Brachyistius frenatus Gill, 1862",
+   "records": 113018,
+   "counts": {
+    "AK": 11,
+    "BC": 1519,
+    "CA": 110943,
+    "OR": 717,
+    "WA": 1113
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "painted-greenling": {
+   "sci": "Oxylebius pictus",
+   "gbifKey": 2336510,
+   "gbifName": "Oxylebius pictus Gill, 1862",
+   "records": 106389,
+   "counts": {
+    "AK": 17,
+    "BC": 1471,
+    "CA": 104237,
+    "OR": 724,
+    "WA": 994
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "bull-sculpin": {
+   "sci": "Enophrys taurina",
+   "gbifKey": 5201184,
+   "gbifName": "Enophrys taurina Gilbert, 1914",
+   "records": 76,
+   "counts": {
+    "CA": 70
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "pacific-sandfish": {
+   "sci": "Trichodon trichodon",
+   "gbifKey": 5210437,
+   "gbifName": "Trichodon trichodon (Tilesius, 1813)",
+   "records": 3031,
+   "counts": {
+    "AK": 742,
+    "BC": 2274,
+    "CA": 2,
+    "OR": 9,
+    "WA": 373
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "tidepool-sculpin": {
+   "sci": "Oligocottus maculosus",
+   "gbifKey": 2333746,
+   "gbifName": "Oligocottus maculosus Girard, 1856",
+   "records": 2245,
+   "counts": {
+    "AK": 285,
+    "BC": 1550,
+    "CA": 233,
+    "KS": 1,
+    "OR": 99,
+    "WA": 1184
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "bullet-mackerel": {
+   "sci": "Auxis rochei",
+   "gbifKey": 4286088,
+   "gbifName": "Auxis rochei (Risso, 1810)",
+   "records": 266,
+   "counts": {
+    "AL": 1,
+    "CA": 7,
+    "CT": 54,
+    "DE": 3,
+    "FL": 14,
+    "MA": 23,
+    "MD": 5,
+    "NC": 2,
+    "NJ": 7,
+    "NL": 1,
+    "NS": 1,
+    "NY": 144,
+    "RI": 27,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "FL",
+    "MA",
+    "MD",
+    "NJ",
+    "NY",
+    "RI"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX"
+   ]
+  },
+  "frigate-mackerel": {
+   "sci": "Auxis thazard",
+   "gbifKey": 4286082,
+   "gbifName": "Auxis thazard (Lacepède, 1800)",
+   "records": 42,
+   "counts": {
+    "AL": 2,
+    "CA": 4,
+    "DE": 2,
+    "FL": 5,
+    "LA": 2,
+    "MD": 2,
+    "MS": 2,
+    "NC": 13,
+    "NJ": 2,
+    "NS": 6,
+    "TX": 1,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "NC",
+    "NS"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "NC",
+    "NS",
+    "TX"
+   ]
+  },
+  "whitebait-smelt": {
+   "sci": "Allosmerus elongatus",
+   "gbifKey": 2410865,
+   "gbifName": "Allosmerus elongatus (Ayres, 1854)",
+   "records": 851,
+   "counts": {
+    "AK": 7,
+    "BC": 765,
+    "CA": 46,
+    "OR": 34,
+    "WA": 484
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "black-marlin": {
+   "sci": "Istiompax indica",
+   "gbifKey": 4285896,
+   "gbifName": "Istiompax indica (Cuvier, 1832)",
+   "records": 1,
+   "counts": {
+    "HI": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [],
+   "regions": [
+    "CA",
+    "HI"
+   ]
+  },
+  "spotfish-surfperch": {
+   "sci": "Hypocritichthys analis",
+   "gbifKey": 2389299,
+   "gbifName": "Hypocritichthys analis (Agassiz, 1861)",
+   "records": 71669,
+   "counts": {
+    "CA": 71125,
+    "OR": 723
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "OR"
+   ],
+   "regions": [
+    "CA",
+    "OR"
+   ]
+  },
+  "finescale-triggerfish": {
+   "sci": "Balistes polylepis",
+   "gbifKey": 2407118,
+   "gbifName": "Balistes polylepis Steindachner, 1876",
+   "records": 71602,
+   "counts": {
+    "AK": 1,
+    "BC": 1,
+    "CA": 71029,
+    "HI": 30,
+    "OR": 718
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "HI"
+   ],
+   "regions": [
+    "CA",
+    "HI"
+   ]
+  },
+  "northern-redbelly-dace": {
+   "sci": "Chrosomus eos",
+   "gbifKey": 2365385,
+   "gbifName": "Chrosomus eos Cope, 1861",
+   "records": 2650,
+   "counts": {
+    "AB": 148,
+    "BC": 10,
+    "CO": 9,
+    "IA": 1,
+    "IN": 1,
+    "MA": 1,
+    "MB": 8,
+    "ME": 5,
+    "MI": 210,
+    "MN": 488,
+    "MT": 12,
+    "NB": 29,
+    "ND": 3,
+    "NE": 28,
+    "NH": 5,
+    "NS": 20,
+    "NT": 19,
+    "NU": 1,
+    "NY": 347,
+    "OK": 1,
+    "ON": 732,
+    "PE": 1,
+    "QC": 150,
+    "SD": 6,
+    "SK": 27,
+    "VT": 156,
+    "WI": 51,
+    "YT": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AB",
+    "BC",
+    "CO",
+    "MB",
+    "ME",
+    "MI",
+    "MN",
+    "MT",
+    "NB",
+    "ND",
+    "NE",
+    "NH",
+    "NS",
+    "NT",
+    "NY",
+    "ON",
+    "QC",
+    "SD",
+    "SK",
+    "VT",
+    "WI"
+   ],
+   "regions": [
+    "AB",
+    "BC",
+    "CO",
+    "MA",
+    "MB",
+    "ME",
+    "MI",
+    "MN",
+    "MT",
+    "NB",
+    "ND",
+    "NE",
+    "NH",
+    "NS",
+    "NT",
+    "NY",
+    "ON",
+    "PA",
+    "QC",
+    "SD",
+    "SK",
+    "VT",
+    "WI"
+   ]
+  },
+  "blacknose-dace": {
+   "sci": "Rhinichthys atratulus",
+   "gbifKey": 2359823,
+   "gbifName": "Rhinichthys atratulus (Hermann, 1804)",
+   "records": 13299,
+   "counts": {
+    "AK": 1,
+    "AL": 320,
+    "BC": 1,
+    "CO": 2,
+    "CT": 77,
+    "DC": 7,
+    "DE": 9,
+    "GA": 106,
+    "IA": 613,
+    "IL": 394,
+    "IN": 68,
+    "KS": 14,
+    "KY": 140,
+    "MA": 116,
+    "MB": 12,
+    "MD": 939,
+    "ME": 7,
+    "MI": 222,
+    "MN": 456,
+    "MO": 2,
+    "MS": 2,
+    "MT": 1,
+    "NB": 100,
+    "NC": 107,
+    "ND": 18,
+    "NE": 53,
+    "NH": 20,
+    "NJ": 979,
+    "NS": 9,
+    "NY": 3952,
+    "OH": 951,
+    "ON": 159,
+    "PA": 406,
+    "QC": 325,
+    "SC": 2,
+    "SD": 19,
+    "SK": 1,
+    "TN": 467,
+    "VA": 597,
+    "VT": 783,
+    "WI": 62,
+    "WV": 400
+   },
+   "nasEstablished": [
+    "NC"
+   ],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DC",
+    "DE",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NS",
+    "NY",
+    "ON",
+    "PA",
+    "QC",
+    "TN",
+    "VA",
+    "VT",
+    "WV"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DC",
+    "DE",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NS",
+    "NY",
+    "ON",
+    "PA",
+    "QC",
+    "RI",
+    "SC",
+    "TN",
+    "VA",
+    "VT",
+    "WV"
+   ]
+  },
+  "banded-killifish": {
+   "sci": "Fundulus diaphanus",
+   "gbifKey": 5712054,
+   "gbifName": "Fundulus diaphanus (Lesueur, 1817)",
+   "records": 5768,
+   "counts": {
+    "AR": 2,
+    "CT": 403,
+    "DC": 10,
+    "DE": 575,
+    "IA": 4,
+    "IL": 133,
+    "IN": 19,
+    "MA": 100,
+    "MB": 3,
+    "MD": 1002,
+    "ME": 44,
+    "MI": 173,
+    "MN": 863,
+    "MO": 1,
+    "NB": 529,
+    "NC": 92,
+    "ND": 1,
+    "NH": 17,
+    "NJ": 1039,
+    "NL": 26,
+    "NS": 804,
+    "NY": 902,
+    "OH": 109,
+    "ON": 404,
+    "OR": 23,
+    "PA": 77,
+    "PE": 324,
+    "QC": 355,
+    "RI": 124,
+    "SC": 10,
+    "SD": 2,
+    "VA": 170,
+    "VT": 135,
+    "WA": 19,
+    "WI": 33,
+    "WV": 20
+   },
+   "nasEstablished": [
+    "ID",
+    "IL",
+    "OH",
+    "OR",
+    "PA",
+    "SD",
+    "WA",
+    "WV"
+   ],
+   "gbifRegions": [
+    "CT",
+    "DC",
+    "DE",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "MA",
+    "MB",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "OH",
+    "ON",
+    "OR",
+    "PA",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "SD",
+    "VA",
+    "VT",
+    "WA",
+    "WI",
+    "WV"
+   ],
+   "regions": [
+    "CT",
+    "DC",
+    "DE",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "MA",
+    "MB",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "NB",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "OH",
+    "ON",
+    "OR",
+    "PA",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "SD",
+    "VA",
+    "VT",
+    "WA",
+    "WI",
+    "WV"
+   ]
+  },
+  "lake-chubsucker": {
+   "sci": "Erimyzon sucetta",
+   "gbifKey": 2358939,
+   "gbifName": "Erimyzon sucetta (Lacepède, 1803)",
+   "records": 4726,
+   "counts": {
+    "AL": 187,
+    "AR": 17,
+    "FL": 2729,
+    "GA": 182,
+    "IL": 90,
+    "IN": 25,
+    "KY": 24,
+    "LA": 67,
+    "MD": 1,
+    "MI": 332,
+    "MO": 14,
+    "MS": 79,
+    "NC": 219,
+    "NE": 1,
+    "NJ": 3,
+    "NY": 20,
+    "OH": 69,
+    "OK": 9,
+    "ON": 16,
+    "SC": 140,
+    "TN": 6,
+    "TX": 251,
+    "VA": 8,
+    "WI": 5
+   },
+   "nasEstablished": [
+    "IL"
+   ],
+   "gbifRegions": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MI",
+    "MO",
+    "MS",
+    "NC",
+    "NJ",
+    "OH",
+    "OK",
+    "ON",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WI"
+   ],
+   "regions": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MI",
+    "MO",
+    "MS",
+    "NC",
+    "NJ",
+    "OH",
+    "OK",
+    "ON",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WI"
+   ]
+  },
+  "spotfin-shiner": {
+   "sci": "Cyprinella spiloptera",
+   "gbifKey": 5207691,
+   "gbifName": "Cyprinella spiloptera (Cope, 1867)",
+   "records": 11428,
+   "counts": {
+    "AL": 334,
+    "AR": 8,
+    "DC": 4,
+    "GA": 8,
+    "IA": 817,
+    "IL": 2288,
+    "IN": 319,
+    "KS": 30,
+    "KY": 1118,
+    "LA": 1,
+    "MB": 4,
+    "MD": 510,
+    "MI": 264,
+    "MN": 616,
+    "MO": 165,
+    "MS": 73,
+    "NC": 119,
+    "ND": 24,
+    "NE": 13,
+    "NJ": 30,
+    "NY": 518,
+    "OH": 2182,
+    "OK": 38,
+    "ON": 442,
+    "PA": 85,
+    "QC": 22,
+    "SD": 4,
+    "TN": 369,
+    "VA": 120,
+    "VT": 24,
+    "WI": 156,
+    "WV": 403
+   },
+   "nasEstablished": [
+    "IA",
+    "MO",
+    "NE",
+    "PA",
+    "SD",
+    "VA"
+   ],
+   "gbifRegions": [
+    "AL",
+    "AR",
+    "DC",
+    "GA",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "MB",
+    "MD",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "NC",
+    "ND",
+    "NE",
+    "NJ",
+    "NY",
+    "OH",
+    "OK",
+    "ON",
+    "PA",
+    "QC",
+    "SD",
+    "TN",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+   ],
+   "regions": [
+    "AL",
+    "AR",
+    "DC",
+    "GA",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "MB",
+    "MD",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "NC",
+    "ND",
+    "NE",
+    "NJ",
+    "NY",
+    "OH",
+    "OK",
+    "ON",
+    "PA",
+    "QC",
+    "SD",
+    "TN",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+   ]
+  },
+  "brassy-minnow": {
+   "sci": "Hybognathus hankinsoni",
+   "gbifKey": 2364394,
+   "gbifName": "Hybognathus hankinsoni Hubbs, 1929",
+   "records": 2481,
+   "counts": {
+    "AB": 21,
+    "BC": 58,
+    "CA": 19,
+    "CO": 186,
+    "IA": 500,
+    "IL": 47,
+    "KS": 19,
+    "MB": 8,
+    "MI": 98,
+    "MN": 421,
+    "MO": 26,
+    "MT": 20,
+    "ND": 2,
+    "NE": 342,
+    "NY": 45,
+    "OH": 3,
+    "ON": 286,
+    "QC": 17,
+    "SD": 41,
+    "SK": 16,
+    "UT": 1,
+    "VA": 1,
+    "VT": 10,
+    "WI": 39,
+    "WY": 95
+   },
+   "nasEstablished": [
+    "CO",
+    "UT"
+   ],
+   "gbifRegions": [
+    "AB",
+    "BC",
+    "CA",
+    "CO",
+    "IA",
+    "IL",
+    "KS",
+    "MB",
+    "MI",
+    "MN",
+    "MO",
+    "MT",
+    "NE",
+    "NY",
+    "OH",
+    "ON",
+    "QC",
+    "SD",
+    "SK",
+    "UT",
+    "VT",
+    "WI",
+    "WY"
+   ],
+   "regions": [
+    "AB",
+    "BC",
+    "CA",
+    "CO",
+    "IA",
+    "IL",
+    "KS",
+    "MB",
+    "MI",
+    "MN",
+    "MO",
+    "MT",
+    "ND",
+    "NE",
+    "NY",
+    "OH",
+    "ON",
+    "QC",
+    "SD",
+    "SK",
+    "UT",
+    "VT",
+    "WI",
+    "WY"
+   ]
+  },
+  "eastern-silvery-minnow": {
+   "sci": "Hybognathus regius",
+   "gbifKey": 2364402,
+   "gbifName": "Hybognathus regius Girard, 1856",
+   "records": 1061,
+   "counts": {
+    "AL": 1,
+    "DC": 1,
+    "DE": 3,
+    "GA": 64,
+    "MA": 1,
+    "MD": 22,
+    "NC": 400,
+    "NH": 1,
+    "NJ": 113,
+    "NY": 46,
+    "ON": 29,
+    "PA": 5,
+    "QC": 39,
+    "SC": 137,
+    "VA": 39,
+    "VT": 55,
+    "WI": 1
+   },
+   "nasEstablished": [
+    "ME"
+   ],
+   "gbifRegions": [
+    "DE",
+    "GA",
+    "MD",
+    "ME",
+    "NC",
+    "NJ",
+    "NY",
+    "ON",
+    "PA",
+    "QC",
+    "SC",
+    "VA",
+    "VT"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "ON",
+    "PA",
+    "QC",
+    "SC",
+    "VA",
+    "VT"
+   ]
+  },
+  "redfin-shiner": {
+   "sci": "Lythrurus umbratilis",
+   "gbifKey": 2366052,
+   "gbifName": "Lythrurus umbratilis (Girard, 1856)",
+   "records": 8397,
+   "counts": {
+    "AR": 790,
+    "IA": 33,
+    "IL": 1973,
+    "IN": 98,
+    "KS": 524,
+    "KY": 375,
+    "LA": 216,
+    "MA": 1,
+    "MI": 42,
+    "MN": 2,
+    "MO": 473,
+    "MS": 186,
+    "NC": 1,
+    "NJ": 6,
+    "NY": 14,
+    "OH": 474,
+    "OK": 1744,
+    "ON": 102,
+    "PA": 1,
+    "TN": 66,
+    "TX": 967,
+    "VA": 1,
+    "WI": 2,
+    "WV": 21
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AR",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MI",
+    "MO",
+    "MS",
+    "NY",
+    "OH",
+    "OK",
+    "ON",
+    "TN",
+    "TX",
+    "WV"
+   ],
+   "regions": [
+    "AR",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "NY",
+    "OH",
+    "OK",
+    "ON",
+    "PA",
+    "TN",
+    "TX",
+    "WI",
+    "WV"
+   ]
+  },
+  "rosyface-shiner": {
+   "sci": "Notropis rubellus",
+   "gbifKey": 2362326,
+   "gbifName": "Notropis rubellus (Agassiz, 1850)",
+   "records": 5124,
+   "counts": {
+    "AL": 3,
+    "AR": 159,
+    "IA": 246,
+    "IL": 381,
+    "IN": 53,
+    "KS": 29,
+    "KY": 718,
+    "MB": 5,
+    "MD": 186,
+    "MI": 129,
+    "MN": 1,
+    "MO": 219,
+    "MS": 2,
+    "NC": 17,
+    "NY": 490,
+    "OH": 654,
+    "OK": 53,
+    "ON": 558,
+    "PA": 120,
+    "QC": 28,
+    "SD": 14,
+    "TN": 87,
+    "TX": 2,
+    "VA": 165,
+    "VT": 44,
+    "WI": 22,
+    "WV": 403
+   },
+   "nasEstablished": [
+    "PA"
+   ],
+   "gbifRegions": [
+    "IL",
+    "IN",
+    "KY",
+    "MB",
+    "MD",
+    "MI",
+    "NY",
+    "OH",
+    "ON",
+    "PA",
+    "QC",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+   ],
+   "regions": [
+    "CT",
+    "IL",
+    "IN",
+    "KY",
+    "MA",
+    "MD",
+    "MI",
+    "MN",
+    "NH",
+    "NY",
+    "OH",
+    "ON",
+    "PA",
+    "QC",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+   ]
+  },
+  "mimic-shiner": {
+   "sci": "Paranotropis volucellus",
+   "gbifKey": 2362211,
+   "gbifName": "Notropis volucellus (Cope, 1865)",
+   "records": 9923,
+   "counts": {
+    "AL": 746,
+    "AR": 97,
+    "GA": 7,
+    "IA": 13,
+    "IL": 239,
+    "IN": 43,
+    "KS": 143,
+    "KY": 763,
+    "LA": 363,
+    "MA": 6,
+    "MB": 18,
+    "MI": 165,
+    "MN": 321,
+    "MO": 158,
+    "MS": 528,
+    "NC": 28,
+    "NH": 3,
+    "NU": 1,
+    "NY": 394,
+    "OH": 873,
+    "OK": 315,
+    "ON": 633,
+    "PA": 49,
+    "QC": 29,
+    "SD": 1,
+    "TN": 343,
+    "TX": 2705,
+    "VA": 67,
+    "VT": 57,
+    "WI": 347,
+    "WV": 101
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "AR",
+    "GA",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MB",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "NC",
+    "NH",
+    "NY",
+    "OH",
+    "OK",
+    "ON",
+    "PA",
+    "QC",
+    "TN",
+    "TX",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+   ],
+   "regions": [
+    "AL",
+    "AR",
+    "CT",
+    "GA",
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MB",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "NC",
+    "ND",
+    "NH",
+    "NY",
+    "OH",
+    "OK",
+    "ON",
+    "PA",
+    "QC",
+    "SD",
+    "TN",
+    "TX",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+   ]
+  },
+  "striped-killifish": {
+   "sci": "Fundulus majalis",
+   "gbifKey": 5203628,
+   "gbifName": "Fundulus majalis (Walbaum, 1792)",
+   "records": 1037,
+   "counts": {
+    "AL": 39,
+    "CT": 170,
+    "DE": 154,
+    "FL": 105,
+    "GA": 64,
+    "LA": 55,
+    "MA": 102,
+    "MD": 286,
+    "ME": 3,
+    "MS": 40,
+    "NB": 1,
+    "NC": 170,
+    "NH": 7,
+    "NJ": 199,
+    "NS": 2,
+    "NY": 188,
+    "PE": 1,
+    "QC": 1,
+    "RI": 82,
+    "SC": 83,
+    "TX": 61,
+    "VA": 125
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "mummichog": {
+   "sci": "Fundulus heteroclitus",
+   "gbifKey": 5712056,
+   "gbifName": "Fundulus heteroclitus (Linnaeus, 1766)",
+   "records": 7873,
+   "counts": {
+    "AL": 4,
+    "CT": 369,
+    "DC": 16,
+    "DE": 353,
+    "FL": 51,
+    "GA": 121,
+    "LA": 15,
+    "MA": 180,
+    "MD": 645,
+    "ME": 204,
+    "MS": 14,
+    "NB": 4200,
+    "NC": 279,
+    "NH": 89,
+    "NJ": 490,
+    "NL": 33,
+    "NS": 5879,
+    "NY": 419,
+    "PA": 8,
+    "PE": 5145,
+    "QC": 3373,
+    "RI": 118,
+    "SC": 176,
+    "TN": 1,
+    "VA": 232
+   },
+   "nasEstablished": [
+    "MD",
+    "NH",
+    "PA"
+   ],
+   "gbifRegions": [
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PA",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PA",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "atlantic-thread-herring": {
+   "sci": "Opisthonema oglinum",
+   "gbifKey": 5214551,
+   "gbifName": "Opisthonema oglinum (Lesueur, 1818)",
+   "records": 2563,
+   "counts": {
+    "AL": 117,
+    "CT": 14,
+    "DE": 93,
+    "FL": 1130,
+    "GA": 36,
+    "LA": 74,
+    "MD": 159,
+    "MS": 85,
+    "NC": 655,
+    "NJ": 91,
+    "NS": 2,
+    "NY": 26,
+    "PE": 2,
+    "SC": 88,
+    "TX": 489,
+    "VA": 365
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "sennet": {
+   "sci": "Sphyraena borealis",
+   "gbifKey": 2394241,
+   "gbifName": "Sphyraena borealis DeKay, 1842",
+   "records": 691,
+   "counts": {
+    "AL": 11,
+    "CT": 91,
+    "DE": 143,
+    "FL": 41,
+    "KS": 1,
+    "LA": 14,
+    "MA": 23,
+    "MD": 201,
+    "MS": 11,
+    "NC": 262,
+    "NJ": 209,
+    "NS": 8,
+    "NY": 123,
+    "RI": 40,
+    "SC": 10,
+    "TX": 22,
+    "VA": 230
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "round-herring": {
+   "sci": "Etrumeus sadina",
+   "gbifKey": 2413189,
+   "gbifName": "Etrumeus sadina (Mitchill, 1814)",
+   "records": 2245,
+   "counts": {
+    "AL": 53,
+    "CA": 145,
+    "CT": 465,
+    "DE": 281,
+    "FL": 117,
+    "GA": 11,
+    "HI": 3,
+    "KS": 4,
+    "LA": 12,
+    "MA": 236,
+    "MD": 370,
+    "ME": 7,
+    "MS": 8,
+    "NB": 4,
+    "NC": 561,
+    "NH": 1,
+    "NJ": 503,
+    "NS": 3,
+    "NY": 573,
+    "RI": 314,
+    "SC": 47,
+    "TX": 75,
+    "VA": 517
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "KS",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NJ",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "striped-anchovy": {
+   "sci": "Anchoa hepsetus",
+   "gbifKey": 2413913,
+   "gbifName": "Anchoa hepsetus (Linnaeus, 1758)",
+   "records": 13333,
+   "counts": {
+    "AL": 9674,
+    "CT": 185,
+    "DE": 642,
+    "FL": 8154,
+    "GA": 69,
+    "LA": 4450,
+    "MA": 23,
+    "MD": 950,
+    "ME": 4,
+    "MS": 8507,
+    "NC": 1280,
+    "NJ": 618,
+    "NS": 2,
+    "NY": 241,
+    "PE": 2,
+    "RI": 65,
+    "SC": 113,
+    "TX": 425,
+    "VA": 1286
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "southern-eagle-ray": {
+   "sci": "Myliobatis goodei",
+   "gbifKey": 2419318,
+   "gbifName": "Myliobatis goodei Garman, 1885",
+   "records": 12,
+   "counts": {
+    "DE": 1,
+    "MD": 3,
+    "NC": 8,
+    "VA": 9
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "NC",
+    "VA"
+   ],
+   "regions": [
+    "FL",
+    "NC",
+    "VA"
+   ]
+  },
+  "lyre-goby": {
+   "sci": "Evorthodus lyricus",
+   "gbifKey": 2379191,
+   "gbifName": "Evorthodus lyricus (Girard, 1858)",
+   "records": 413,
+   "counts": {
+    "AL": 48,
+    "FL": 87,
+    "GA": 5,
+    "KS": 1,
+    "LA": 213,
+    "MS": 89,
+    "NC": 24,
+    "NJ": 1,
+    "NY": 1,
+    "SC": 17,
+    "TX": 118
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "spiny-butterfly-ray": {
+   "sci": "Gymnura altavela",
+   "gbifKey": 5216232,
+   "gbifName": "Gymnura altavela (Linnaeus, 1758)",
+   "records": 879,
+   "counts": {
+    "CT": 2,
+    "DE": 115,
+    "MD": 303,
+    "NC": 620,
+    "NJ": 73,
+    "NY": 7,
+    "SC": 4,
+    "VA": 654
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "DE",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "yellowfin-menhaden": {
+   "sci": "Brevoortia smithi",
+   "gbifKey": 5214545,
+   "gbifName": "Brevoortia smithi Hildebrand, 1941",
+   "records": 70,
+   "counts": {
+    "AL": 2,
+    "FL": 55,
+    "GA": 12,
+    "LA": 2,
+    "MS": 3,
+    "NC": 6,
+    "SC": 7,
+    "TX": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "GA",
+    "MS",
+    "NC",
+    "SC"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "spanish-sardine": {
+   "sci": "Sardinella aurita",
+   "gbifKey": 2412864,
+   "gbifName": "Sardinella aurita Valenciennes, 1847",
+   "records": 951,
+   "counts": {
+    "AL": 42,
+    "CT": 26,
+    "DE": 44,
+    "FL": 151,
+    "GA": 29,
+    "LA": 14,
+    "MD": 70,
+    "MS": 16,
+    "NC": 525,
+    "NJ": 52,
+    "NY": 29,
+    "RI": 10,
+    "SC": 73,
+    "TX": 123,
+    "VA": 153
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "inland-silverside": {
+   "sci": "Menidia beryllina",
+   "gbifKey": 2412295,
+   "gbifName": "Menidia beryllina (Cope, 1867)",
+   "records": 18825,
+   "counts": {
+    "AL": 781,
+    "AR": 95,
+    "AZ": 1,
+    "CA": 20,
+    "CO": 1,
+    "CT": 52,
+    "DC": 2,
+    "DE": 69,
+    "FL": 818,
+    "GA": 30,
+    "IL": 49,
+    "IN": 1,
+    "KS": 10,
+    "KY": 7,
+    "LA": 2420,
+    "MA": 47,
+    "MD": 226,
+    "ME": 1,
+    "MO": 10,
+    "MS": 941,
+    "NC": 237,
+    "NH": 3,
+    "NJ": 88,
+    "NM": 519,
+    "NY": 56,
+    "OK": 1182,
+    "RI": 47,
+    "SC": 82,
+    "TN": 15,
+    "TX": 11456,
+    "VA": 176
+   },
+   "nasEstablished": [
+    "CA",
+    "KS",
+    "OK",
+    "TX"
+   ],
+   "gbifRegions": [
+    "AL",
+    "AR",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "IL",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "MO",
+    "MS",
+    "NC",
+    "NJ",
+    "NM",
+    "NY",
+    "OK",
+    "RI",
+    "SC",
+    "TN",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "AR",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "IL",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "MO",
+    "MS",
+    "NC",
+    "NJ",
+    "NM",
+    "NY",
+    "OK",
+    "RI",
+    "SC",
+    "TN",
+    "TX",
+    "VA"
+   ]
+  },
+  "fantail-mullet": {
+   "sci": "Mugil trichodon",
+   "gbifKey": 2400602,
+   "gbifName": "Mugil trichodon Poey, 1875",
+   "records": 20,
+   "counts": {
+    "FL": 21
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "spiny-searobin": {
+   "sci": "Prionotus alatus",
+   "gbifKey": 5201577,
+   "gbifName": "Prionotus alatus Goode & Bean, 1883",
+   "records": 238,
+   "counts": {
+    "AL": 21,
+    "FL": 63,
+    "GA": 1,
+    "LA": 24,
+    "MD": 8,
+    "MS": 7,
+    "NC": 94,
+    "NJ": 4,
+    "SC": 18,
+    "TX": 14,
+    "VA": 19
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "shorttail-snake-eel": {
+   "sci": "Callechelys guineensis",
+   "gbifKey": 2405229,
+   "gbifName": "Callechelys guineensis (Osório, 1893)",
+   "records": 4,
+   "counts": {
+    "FL": 2,
+    "NC": 2,
+    "SC": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "SC",
+    "TX"
+   ]
+  },
+  "palespotted-eel": {
+   "sci": "Ophichthus puncticeps",
+   "gbifKey": 5213207,
+   "gbifName": "Ophichthus puncticeps (Kaup, 1859)",
+   "records": 157,
+   "counts": {
+    "AL": 22,
+    "FL": 49,
+    "GA": 4,
+    "LA": 5,
+    "MS": 7,
+    "NC": 79,
+    "SC": 13,
+    "VA": 7
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "scaled-sardine": {
+   "sci": "Harengula jaguana",
+   "gbifKey": 2412960,
+   "gbifName": "Harengula jaguana Poey, 1865",
+   "records": 3919,
+   "counts": {
+    "AL": 1354,
+    "FL": 2583,
+    "GA": 2,
+    "LA": 676,
+    "MS": 1206,
+    "NC": 2,
+    "SC": 1,
+    "TX": 1043
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "swordspine-snook": {
+   "sci": "Centropomus ensiferus",
+   "gbifKey": 2369651,
+   "gbifName": "Centropomus ensiferus Poey, 1860",
+   "records": 12,
+   "counts": {
+    "FL": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "bay-whiff": {
+   "sci": "Citharichthys spilopterus",
+   "gbifKey": 2408720,
+   "gbifName": "Citharichthys spilopterus Günther, 1862",
+   "records": 17116,
+   "counts": {
+    "AL": 10729,
+    "CT": 1,
+    "DE": 8,
+    "FL": 10895,
+    "GA": 7,
+    "LA": 1795,
+    "MA": 4,
+    "MD": 15,
+    "ME": 1,
+    "MS": 8707,
+    "NC": 83,
+    "NH": 1,
+    "NJ": 18,
+    "NY": 24,
+    "RI": 2,
+    "SC": 28,
+    "TX": 5459,
+    "VA": 26
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "redeye-mullet": {
+   "sci": "Mugil rubrioculus",
+   "gbifKey": 2400636,
+   "gbifName": "Mugil rubrioculus Harrison, Nirchio, Oliveira, Ron & Gaviria, 2007",
+   "records": 101,
+   "counts": {
+    "FL": 101
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "leopard-searobin": {
+   "sci": "Prionotus scitulus",
+   "gbifKey": 7677037,
+   "gbifName": "Prionotus scitulus Jordan & Gilbert, 1882",
+   "records": 1106,
+   "counts": {
+    "AL": 412,
+    "CT": 3,
+    "DE": 3,
+    "FL": 761,
+    "GA": 21,
+    "LA": 143,
+    "MA": 2,
+    "MD": 4,
+    "MS": 238,
+    "NC": 198,
+    "NJ": 1,
+    "NY": 3,
+    "RI": 3,
+    "SC": 70,
+    "TX": 25,
+    "VA": 9
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "blue-croaker": {
+   "sci": "Corvula batabana",
+   "gbifKey": 2400203,
+   "gbifName": "Corvula batabana (Poey, 1860)",
+   "records": 12,
+   "counts": {
+    "FL": 10,
+    "LA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "LA"
+   ]
+  },
+  "striped-croaker": {
+   "sci": "Corvula sanctaeluciae",
+   "gbifKey": 2400198,
+   "gbifName": "Corvula sanctaeluciae Jordan, 1890",
+   "records": 16,
+   "counts": {
+    "FL": 15
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "dusky-pipefish": {
+   "sci": "Syngnathus floridae",
+   "gbifKey": 2332961,
+   "gbifName": "Syngnathus floridae (Jordan & Gilbert, 1882)",
+   "records": 725,
+   "counts": {
+    "AL": 29,
+    "DE": 49,
+    "FL": 472,
+    "LA": 38,
+    "MD": 53,
+    "MS": 25,
+    "NC": 42,
+    "NJ": 9,
+    "NY": 5,
+    "SC": 1,
+    "TX": 102,
+    "VA": 53
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "marsh-killifish": {
+   "sci": "Fundulus confluentus",
+   "gbifKey": 5203624,
+   "gbifName": "Fundulus confluentus Goode & Bean, 1879",
+   "records": 334,
+   "counts": {
+    "AL": 75,
+    "CT": 1,
+    "DE": 1,
+    "FL": 226,
+    "GA": 13,
+    "LA": 43,
+    "MA": 2,
+    "MD": 4,
+    "MS": 41,
+    "NC": 48,
+    "NY": 1,
+    "RI": 2,
+    "SC": 12,
+    "TX": 1,
+    "VA": 14
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "diamond-killifish": {
+   "sci": "Fundulus xenicus",
+   "gbifKey": 5203615,
+   "gbifName": "Fundulus xenicus Jordan & Gilbert, 1882",
+   "records": 1264,
+   "counts": {
+    "AL": 199,
+    "FL": 176,
+    "LA": 294,
+    "MS": 192,
+    "TX": 808
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ]
+  },
+  "rainwater-killifish": {
+   "sci": "Lucania parva",
+   "gbifKey": 2349567,
+   "gbifName": "Lucania parva (Baird & Girard, 1855)",
+   "records": 28571,
+   "counts": {
+    "AL": 188,
+    "CA": 47,
+    "CT": 6,
+    "DE": 77,
+    "FL": 23737,
+    "GA": 4,
+    "LA": 590,
+    "MA": 20,
+    "MD": 129,
+    "MS": 270,
+    "NC": 125,
+    "NJ": 68,
+    "NM": 921,
+    "NY": 15,
+    "OR": 10,
+    "RI": 22,
+    "SC": 18,
+    "TX": 2405,
+    "UT": 10,
+    "VA": 80
+   },
+   "nasEstablished": [
+    "NJ",
+    "TX"
+   ],
+   "gbifRegions": [
+    "AL",
+    "CA",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NM",
+    "NY",
+    "OR",
+    "RI",
+    "SC",
+    "TX",
+    "UT",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CA",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NM",
+    "NY",
+    "OR",
+    "RI",
+    "SC",
+    "TX",
+    "UT",
+    "VA"
+   ]
+  },
+  "sailfin-molly": {
+   "sci": "Poecilia latipinna",
+   "gbifKey": 5203752,
+   "gbifName": "Poecilia latipinna (Lesueur, 1821)",
+   "records": 6410,
+   "counts": {
+    "AB": 24,
+    "AL": 266,
+    "AZ": 49,
+    "CA": 59,
+    "FL": 1762,
+    "GA": 67,
+    "HI": 10,
+    "IL": 3,
+    "LA": 972,
+    "MS": 395,
+    "MT": 1,
+    "NC": 27,
+    "NM": 8,
+    "NV": 22,
+    "SC": 74,
+    "TX": 3079
+   },
+   "nasEstablished": [
+    "AZ",
+    "HI",
+    "TX"
+   ],
+   "gbifRegions": [
+    "AL",
+    "AZ",
+    "CA",
+    "FL",
+    "GA",
+    "HI",
+    "LA",
+    "MS",
+    "NC",
+    "NV",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "AZ",
+    "CA",
+    "FL",
+    "GA",
+    "HI",
+    "LA",
+    "MS",
+    "NC",
+    "NV",
+    "SC",
+    "TX"
+   ]
+  },
+  "shortfin-searobin": {
+   "sci": "Bellator brachychir",
+   "gbifKey": 5201606,
+   "gbifName": "Bellator brachychir (Regan, 1914)",
+   "records": 19,
+   "counts": {
+    "FL": 2,
+    "LA": 2,
+    "NC": 8,
+    "SC": 3,
+    "TX": 4,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "pilotfish": {
+   "sci": "Naucrates ductor",
+   "gbifKey": 2391379,
+   "gbifName": "Naucrates ductor (Linnaeus, 1758)",
+   "records": 41,
+   "counts": {
+    "AL": 2,
+    "CA": 4,
+    "DE": 1,
+    "FL": 3,
+    "HI": 2,
+    "LA": 2,
+    "MD": 3,
+    "MS": 2,
+    "NC": 6,
+    "NJ": 1,
+    "NS": 2,
+    "SC": 1,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "FL",
+    "NC"
+   ],
+   "regions": [
+    "AL",
+    "CA",
+    "FL",
+    "GA",
+    "HI",
+    "NC",
+    "NS"
+   ]
+  },
+  "atlantic-angel-shark": {
+   "sci": "Squatina dumeril",
+   "gbifKey": 2417800,
+   "gbifName": "Squatina dumeril Lesueur, 1818",
+   "records": 1060,
+   "counts": {
+    "AL": 15,
+    "DE": 151,
+    "FL": 30,
+    "LA": 6,
+    "MD": 262,
+    "MS": 1,
+    "NC": 690,
+    "NJ": 84,
+    "SC": 2,
+    "TX": 33,
+    "VA": 678
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "DE",
+    "FL",
+    "LA",
+    "MD",
+    "NC",
+    "NJ",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "round-scad": {
+   "sci": "Decapterus punctatus",
+   "gbifKey": 2391041,
+   "gbifName": "Decapterus punctatus (Cuvier, 1829)",
+   "records": 2149,
+   "counts": {
+    "AL": 56,
+    "CT": 228,
+    "DE": 136,
+    "FL": 456,
+    "GA": 39,
+    "LA": 26,
+    "MA": 104,
+    "MD": 190,
+    "ME": 30,
+    "MS": 25,
+    "NB": 1,
+    "NC": 954,
+    "NH": 14,
+    "NJ": 209,
+    "NS": 2,
+    "NY": 257,
+    "RI": 160,
+    "SC": 129,
+    "TX": 74,
+    "VA": 226
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "southern-puffer": {
+   "sci": "Sphoeroides nephelus",
+   "gbifKey": 2407872,
+   "gbifName": "Sphoeroides nephelus (Goode & Bean, 1882)",
+   "records": 3917,
+   "counts": {
+    "AL": 19,
+    "DE": 2,
+    "FL": 3843,
+    "GA": 1,
+    "LA": 25,
+    "MD": 2,
+    "MS": 21,
+    "NC": 22,
+    "OR": 1,
+    "SC": 1,
+    "TX": 19,
+    "VA": 4,
+    "WA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "NC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "offshore-lizardfish": {
+   "sci": "Synodus poeyi",
+   "gbifKey": 5212628,
+   "gbifName": "Synodus poeyi Jordan, 1887",
+   "records": 456,
+   "counts": {
+    "AL": 67,
+    "FL": 136,
+    "GA": 2,
+    "LA": 10,
+    "MD": 2,
+    "MS": 15,
+    "NC": 230,
+    "NJ": 4,
+    "SC": 27,
+    "TX": 32,
+    "VA": 23
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "bigeye-cigarfish": {
+   "sci": "Cubiceps pauciradiatus",
+   "gbifKey": 2381926,
+   "gbifName": "Cubiceps pauciradiatus Günther, 1872",
+   "records": 148,
+   "counts": {
+    "AL": 2,
+    "CA": 1,
+    "FL": 16,
+    "HI": 36,
+    "LA": 4,
+    "MS": 1,
+    "NC": 32,
+    "NS": 4,
+    "TX": 4,
+    "VA": 6
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "HI",
+    "LA",
+    "NC",
+    "NS",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "atlantic-flyingfish": {
+   "sci": "Cheilopogon melanurus",
+   "gbifKey": 5207955,
+   "gbifName": "Cheilopogon melanurus (Valenciennes, 1847)",
+   "records": 172,
+   "counts": {
+    "AL": 4,
+    "FL": 62,
+    "GA": 1,
+    "LA": 8,
+    "MS": 2,
+    "NB": 1,
+    "NC": 62,
+    "NS": 1,
+    "NY": 1,
+    "SC": 3,
+    "TX": 14,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "sheepshead-porgy": {
+   "sci": "Calamus penna",
+   "gbifKey": 5211002,
+   "gbifName": "Calamus penna (Valenciennes, 1830)",
+   "records": 277,
+   "counts": {
+    "AL": 1,
+    "FL": 266,
+    "GA": 1,
+    "NC": 14,
+    "SC": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "NC"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "NC",
+    "SC"
+   ]
+  },
+  "whitefin-sharksucker": {
+   "sci": "Echeneis neucratoides",
+   "gbifKey": 2375299,
+   "gbifName": "Echeneis neucratoides Zuiew, 1789",
+   "records": 61,
+   "counts": {
+    "AL": 13,
+    "FL": 49,
+    "LA": 2,
+    "MS": 6,
+    "SC": 3,
+    "TX": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "MS",
+    "SC"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "fringed-flounder": {
+   "sci": "Etropus crossotus",
+   "gbifKey": 8123721,
+   "gbifName": "Etropus crossotus Jordan & Gilbert, 1882",
+   "records": 12099,
+   "counts": {
+    "AL": 9642,
+    "DE": 6,
+    "FL": 8614,
+    "GA": 20,
+    "LA": 3431,
+    "MD": 15,
+    "MS": 8766,
+    "NC": 106,
+    "NJ": 6,
+    "NS": 5,
+    "NY": 1,
+    "PE": 5,
+    "SC": 59,
+    "TX": 2123,
+    "VA": 33
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "striped-blenny": {
+   "sci": "Chasmodes bosquianus",
+   "gbifKey": 5211360,
+   "gbifName": "Chasmodes bosquianus (Lacepède, 1800)",
+   "records": 295,
+   "counts": {
+    "AL": 21,
+    "CT": 5,
+    "DE": 37,
+    "FL": 136,
+    "GA": 1,
+    "LA": 17,
+    "MD": 71,
+    "MS": 20,
+    "NC": 17,
+    "NJ": 13,
+    "NY": 6,
+    "SC": 8,
+    "TX": 36,
+    "VA": 42
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "FL",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "VA"
+   ]
+  },
+  "spotfin-butterflyfish": {
+   "sci": "Chaetodon ocellatus",
+   "gbifKey": 2385448,
+   "gbifName": "Chaetodon ocellatus Bloch, 1787",
+   "records": 13747,
+   "counts": {
+    "AL": 13,
+    "CT": 26,
+    "DE": 12,
+    "FL": 13537,
+    "GA": 5,
+    "LA": 1,
+    "MA": 12,
+    "MD": 24,
+    "NB": 4,
+    "NC": 78,
+    "NJ": 49,
+    "NM": 1,
+    "NS": 6,
+    "NY": 63,
+    "RI": 25,
+    "SC": 14,
+    "TX": 21,
+    "VA": 22
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "french-grunt": {
+   "sci": "Haemulon flavolineatum",
+   "gbifKey": 2382521,
+   "gbifName": "Haemulon flavolineatum (Desmarest, 1823)",
+   "records": 26901,
+   "counts": {
+    "AL": 1,
+    "FL": 26907,
+    "LA": 2,
+    "MS": 1,
+    "NC": 1,
+    "NM": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "SC",
+    "TX"
+   ]
+  },
+  "sailors-choice": {
+   "sci": "Haemulon parra",
+   "gbifKey": 2382511,
+   "gbifName": "Haemulon parra (Desmarest, 1823)",
+   "records": 2556,
+   "counts": {
+    "FL": 2554
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "TX"
+   ]
+  },
+  "bluestriped-grunt": {
+   "sci": "Haemulon sciurus",
+   "gbifKey": 2382543,
+   "gbifName": "Haemulon sciurus (Shaw, 1803)",
+   "records": 24818,
+   "counts": {
+    "FL": 24796,
+    "LA": 1,
+    "NC": 2,
+    "TX": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "SC"
+   ]
+  },
+  "reef-shark": {
+   "sci": "Carcharhinus perezii",
+   "gbifKey": 2418059,
+   "gbifName": "Carcharhinus perezii (Poey, 1876)",
+   "records": 131,
+   "counts": {
+    "FL": 140,
+    "NC": 1,
+    "TX": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ]
+  },
+  "rosette-skate": {
+   "sci": "Leucoraja garmani",
+   "gbifKey": 2419858,
+   "gbifName": "Leucoraja garmani (Whitley, 1939)",
+   "records": 1448,
+   "counts": {
+    "CT": 10,
+    "DE": 14,
+    "FL": 11,
+    "GA": 3,
+    "KS": 1,
+    "LA": 1,
+    "MA": 11,
+    "MD": 187,
+    "ME": 4,
+    "NB": 6,
+    "NC": 454,
+    "NJ": 184,
+    "NS": 9,
+    "NY": 36,
+    "RI": 12,
+    "SC": 9,
+    "TX": 3,
+    "VA": 532
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NB",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NB",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "roundel-skate": {
+   "sci": "Rostroraja texana",
+   "gbifKey": 10798248,
+   "gbifName": "Rostroraja texana (Chandler, 1921)",
+   "records": 8,
+   "counts": {
+    "AL": 2,
+    "FL": 3,
+    "LA": 4,
+    "MS": 1,
+    "TX": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "LA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ]
+  },
+  "snakefish": {
+   "sci": "Trachinocephalus myops",
+   "gbifKey": 5212618,
+   "gbifName": "Trachinocephalus myops (Forster, 1801)",
+   "records": 841,
+   "counts": {
+    "AL": 64,
+    "CT": 6,
+    "DE": 4,
+    "FL": 153,
+    "GA": 24,
+    "HI": 79,
+    "LA": 27,
+    "MA": 3,
+    "MD": 6,
+    "MS": 41,
+    "NC": 438,
+    "NJ": 3,
+    "NS": 34,
+    "NY": 8,
+    "ON": 1,
+    "RI": 8,
+    "SC": 85,
+    "TX": 11,
+    "VA": 11
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "keeltail-needlefish": {
+   "sci": "Platybelone argalus",
+   "gbifKey": 4286140,
+   "gbifName": "Platybelone argalus (Lesueur, 1821)",
+   "records": 136,
+   "counts": {
+    "AL": 1,
+    "CA": 1,
+    "FL": 16,
+    "HI": 51,
+    "LA": 1,
+    "MS": 1,
+    "NC": 10,
+    "SC": 1,
+    "TX": 2,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "HI",
+    "NC"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "HI",
+    "NC",
+    "SC",
+    "VA"
+   ]
+  },
+  "oceanic-puffer": {
+   "sci": "Lagocephalus lagocephalus",
+   "gbifKey": 4284320,
+   "gbifName": "Lagocephalus lagocephalus (Linnaeus, 1758)",
+   "records": 27,
+   "counts": {
+    "CA": 5,
+    "HI": 19,
+    "NC": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "HI"
+   ],
+   "regions": [
+    "CA",
+    "FL",
+    "HI",
+    "NC"
+   ]
+  },
+  "scrawled-cowfish": {
+   "sci": "Acanthostracion quadricornis",
+   "gbifKey": 2408197,
+   "gbifName": "Acanthostracion quadricornis (Linnaeus, 1758)",
+   "records": 1146,
+   "counts": {
+    "AL": 26,
+    "BC": 1,
+    "DE": 1,
+    "FL": 994,
+    "GA": 14,
+    "LA": 16,
+    "MA": 1,
+    "MD": 1,
+    "MS": 14,
+    "NC": 44,
+    "RI": 1,
+    "SC": 18,
+    "TX": 55,
+    "VA": 2,
+    "WA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "emerald-parrotfish": {
+   "sci": "Nicholsina usta",
+   "gbifKey": 4285799,
+   "gbifName": "Nicholsina usta (Valenciennes, 1840)",
+   "records": 575,
+   "counts": {
+    "AL": 1,
+    "DE": 1,
+    "FL": 551,
+    "GA": 1,
+    "LA": 1,
+    "MD": 1,
+    "MS": 1,
+    "NC": 14,
+    "NJ": 1,
+    "SC": 1,
+    "TX": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "NC"
+   ],
+   "regions": [
+    "DE",
+    "FL",
+    "GA",
+    "MD",
+    "NC",
+    "NJ",
+    "SC",
+    "VA"
+   ]
+  },
+  "glasseye-snapper": {
+   "sci": "Heteropriacanthus cruentatus",
+   "gbifKey": 2375045,
+   "gbifName": "Heteropriacanthus cruentatus (Lacepède, 1801)",
+   "records": 486,
+   "counts": {
+    "CT": 3,
+    "DE": 1,
+    "FL": 348,
+    "HI": 52,
+    "MA": 1,
+    "MD": 1,
+    "NC": 13,
+    "NJ": 5,
+    "NS": 1,
+    "NY": 6,
+    "PE": 1,
+    "RI": 1,
+    "SC": 1,
+    "TX": 2,
+    "VA": 6
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "FL",
+    "NC",
+    "NJ",
+    "NY",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "VA"
+   ]
+  },
+  "spanish-grunt": {
+   "sci": "Haemulon macrostoma",
+   "gbifKey": 2382517,
+   "gbifName": "Haemulon macrostomum Günther, 1859",
+   "records": 1933,
+   "counts": {
+    "FL": 1931,
+    "NC": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "freckled-skate": {
+   "sci": "Leucoraja lentiginosa",
+   "gbifKey": 2419861,
+   "gbifName": "Leucoraja lentiginosa (Bigelow & Schroeder, 1951)",
+   "records": 26,
+   "counts": {
+    "AL": 5,
+    "FL": 17,
+    "TX": 4
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ]
+  },
+  "sand-diver": {
+   "sci": "Synodus intermedius",
+   "gbifKey": 5212673,
+   "gbifName": "Synodus intermedius (Spix & Agassiz, 1829)",
+   "records": 623,
+   "counts": {
+    "AL": 6,
+    "CT": 1,
+    "FL": 535,
+    "GA": 3,
+    "LA": 1,
+    "MS": 1,
+    "NC": 68,
+    "NJ": 2,
+    "NY": 1,
+    "SC": 14,
+    "TX": 1,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "NC",
+    "SC"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "NC",
+    "SC"
+   ]
+  },
+  "striped-cusk-eel": {
+   "sci": "Ophidion marginatum",
+   "gbifKey": 5203038,
+   "gbifName": "Ophidion marginatum DeKay, 1842",
+   "records": 916,
+   "counts": {
+    "AL": 5,
+    "CT": 49,
+    "DE": 406,
+    "FL": 9,
+    "GA": 7,
+    "LA": 5,
+    "MA": 8,
+    "MD": 508,
+    "MS": 5,
+    "NC": 270,
+    "NJ": 385,
+    "NS": 3,
+    "NY": 98,
+    "PE": 3,
+    "RI": 19,
+    "SC": 18,
+    "TX": 2,
+    "VA": 468
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "bluespotted-cornetfish": {
+   "sci": "Fistularia tabacaria",
+   "gbifKey": 5200941,
+   "gbifName": "Fistularia tabacaria Linnaeus, 1758",
+   "records": 217,
+   "counts": {
+    "AL": 4,
+    "CT": 33,
+    "DE": 10,
+    "FL": 48,
+    "GA": 5,
+    "KS": 1,
+    "LA": 1,
+    "MA": 22,
+    "MD": 25,
+    "MS": 2,
+    "NC": 64,
+    "NJ": 25,
+    "NS": 2,
+    "NY": 38,
+    "RI": 27,
+    "SC": 6,
+    "TX": 6,
+    "VA": 41
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "VA"
+   ]
+  },
+  "whalesucker": {
+   "sci": "Remora australis",
+   "gbifKey": 2375286,
+   "gbifName": "Remora australis (Bennett, 1840)",
+   "records": 8,
+   "counts": {
+    "CA": 5,
+    "HI": 1,
+    "NS": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA",
+    "SC",
+    "WA"
+   ]
+  },
+  "rough-scad": {
+   "sci": "Trachurus lathami",
+   "gbifKey": 5210468,
+   "gbifName": "Trachurus lathami Nichols, 1920",
+   "records": 1452,
+   "counts": {
+    "AL": 136,
+    "CT": 234,
+    "DE": 165,
+    "FL": 155,
+    "GA": 6,
+    "LA": 57,
+    "MA": 121,
+    "MD": 223,
+    "ME": 29,
+    "MS": 39,
+    "NB": 1,
+    "NC": 516,
+    "NH": 14,
+    "NJ": 241,
+    "NS": 3,
+    "NY": 274,
+    "RI": 168,
+    "SC": 28,
+    "TX": 72,
+    "VA": 312
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "spotted-whiff": {
+   "sci": "Citharichthys macrops",
+   "gbifKey": 2408741,
+   "gbifName": "Citharichthys macrops Dresel, 1885",
+   "records": 669,
+   "counts": {
+    "AL": 388,
+    "CT": 1,
+    "DE": 3,
+    "FL": 367,
+    "GA": 24,
+    "LA": 194,
+    "MD": 3,
+    "MS": 246,
+    "NC": 103,
+    "NJ": 5,
+    "NY": 1,
+    "SC": 51,
+    "TX": 47,
+    "VA": 12
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "blackcheek-tonguefish": {
+   "sci": "Symphurus plagiusa",
+   "gbifKey": 2409475,
+   "gbifName": "Symphurus plagiusa (Linnaeus, 1766)",
+   "records": 14662,
+   "counts": {
+    "AL": 12069,
+    "DE": 78,
+    "FL": 12210,
+    "GA": 62,
+    "LA": 1301,
+    "MA": 1,
+    "MD": 171,
+    "MS": 11304,
+    "NC": 495,
+    "NJ": 39,
+    "NS": 3,
+    "NY": 10,
+    "PE": 3,
+    "RI": 1,
+    "SC": 130,
+    "TX": 1102,
+    "VA": 311
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "atlantic-agujon": {
+   "sci": "Tylosurus acus",
+   "gbifKey": 4286156,
+   "gbifName": "Tylosurus acus (Lacepède, 1803)",
+   "records": 91,
+   "counts": {
+    "CT": 1,
+    "FL": 31,
+    "GA": 1,
+    "HI": 1,
+    "LA": 1,
+    "MD": 2,
+    "NC": 39,
+    "NJ": 1,
+    "NY": 1,
+    "SC": 5,
+    "TX": 2,
+    "VA": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "NC",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "skilletfish": {
+   "sci": "Gobiesox strumosus",
+   "gbifKey": 2411317,
+   "gbifName": "Gobiesox strumosus Cope, 1870",
+   "records": 890,
+   "counts": {
+    "AL": 158,
+    "CT": 9,
+    "DE": 24,
+    "FL": 269,
+    "GA": 9,
+    "LA": 206,
+    "MD": 88,
+    "MS": 186,
+    "NC": 122,
+    "NJ": 22,
+    "NY": 20,
+    "RI": 1,
+    "SC": 105,
+    "TX": 251,
+    "VA": 58
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "marbled-puffer": {
+   "sci": "Sphoeroides dorsalis",
+   "gbifKey": 2407870,
+   "gbifName": "Sphoeroides dorsalis Longley, 1934",
+   "records": 414,
+   "counts": {
+    "AL": 30,
+    "DE": 1,
+    "FL": 149,
+    "GA": 16,
+    "LA": 26,
+    "MD": 2,
+    "MS": 15,
+    "NC": 151,
+    "NS": 1,
+    "SC": 19,
+    "TX": 55,
+    "VA": 10
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "least-puffer": {
+   "sci": "Sphoeroides parvus",
+   "gbifKey": 2407855,
+   "gbifName": "Sphoeroides parvus Shipp & Yerger, 1969",
+   "records": 10468,
+   "counts": {
+    "AL": 4756,
+    "FL": 4324,
+    "GA": 1,
+    "LA": 1771,
+    "MS": 3807,
+    "NC": 1,
+    "TX": 5466
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ]
+  },
+  "bandtail-puffer": {
+   "sci": "Sphoeroides spengleri",
+   "gbifKey": 2407829,
+   "gbifName": "Sphoeroides spengleri (Bloch, 1785)",
+   "records": 1201,
+   "counts": {
+    "AL": 6,
+    "CT": 6,
+    "DE": 2,
+    "FL": 1047,
+    "GA": 2,
+    "LA": 30,
+    "MA": 2,
+    "MD": 2,
+    "MS": 2,
+    "NC": 28,
+    "NJ": 4,
+    "NS": 5,
+    "NY": 8,
+    "PE": 1,
+    "RI": 6,
+    "SC": 4,
+    "TX": 77,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "FL",
+    "LA",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "checkered-puffer": {
+   "sci": "Sphoeroides testudineus",
+   "gbifKey": 2407878,
+   "gbifName": "Sphoeroides testudineus (Linnaeus, 1758)",
+   "records": 828,
+   "counts": {
+    "FL": 828
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "DE",
+    "FL",
+    "GA",
+    "MD",
+    "NC",
+    "NJ",
+    "SC",
+    "VA"
+   ]
+  },
+  "trunkfish": {
+   "sci": "Lactophrys trigonus",
+   "gbifKey": 2408096,
+   "gbifName": "Lactophrys trigonus (Linnaeus, 1758)",
+   "records": 379,
+   "counts": {
+    "AL": 2,
+    "CT": 1,
+    "DE": 2,
+    "FL": 364,
+    "GA": 1,
+    "LA": 3,
+    "MD": 2,
+    "MS": 2,
+    "NC": 2,
+    "NJ": 2,
+    "NY": 2,
+    "RI": 1,
+    "SC": 2,
+    "TX": 2,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "LA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "pearly-razorfish": {
+   "sci": "Xyrichtys novacula",
+   "gbifKey": 2383057,
+   "gbifName": "Xyrichtys novacula (Linnaeus, 1758)",
+   "records": 433,
+   "counts": {
+    "AL": 38,
+    "FL": 310,
+    "GA": 2,
+    "LA": 6,
+    "MS": 14,
+    "NC": 86,
+    "SC": 14,
+    "TX": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "NC",
+    "SC"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC"
+   ]
+  },
+  "tattler": {
+   "sci": "Serranus phoebe",
+   "gbifKey": 2388747,
+   "gbifName": "Serranus phoebe Poey, 1851",
+   "records": 470,
+   "counts": {
+    "AL": 182,
+    "FL": 228,
+    "GA": 6,
+    "LA": 4,
+    "MS": 12,
+    "NC": 184,
+    "SC": 23,
+    "TX": 13,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "grass-porgy": {
+   "sci": "Calamus arctifrons",
+   "gbifKey": 5210996,
+   "gbifName": "Calamus arctifrons Goode & Bean, 1882",
+   "records": 85,
+   "counts": {
+    "FL": 79,
+    "TX": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "MS"
+   ]
+  },
+  "littlehead-porgy": {
+   "sci": "Calamus proridens",
+   "gbifKey": 5210999,
+   "gbifName": "Calamus proridens Jordan & Gilbert, 1884",
+   "records": 261,
+   "counts": {
+    "FL": 258,
+    "GA": 4,
+    "NC": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "GA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "chain-dogfish": {
+   "sci": "Scyliorhinus retifer",
+   "gbifKey": 2418664,
+   "gbifName": "Scyliorhinus retifer (Garman, 1881)",
+   "records": 1138,
+   "counts": {
+    "AL": 12,
+    "CT": 3,
+    "DE": 6,
+    "FL": 69,
+    "GA": 2,
+    "LA": 20,
+    "MA": 1,
+    "MD": 123,
+    "ME": 1,
+    "MS": 2,
+    "NC": 198,
+    "NH": 1,
+    "NJ": 113,
+    "NY": 117,
+    "RI": 2,
+    "SC": 1,
+    "TX": 6,
+    "VA": 347
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "LA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "bignose-shark": {
+   "sci": "Carcharhinus altimus",
+   "gbifKey": 2418002,
+   "gbifName": "Carcharhinus altimus (Springer, 1950)",
+   "records": 11,
+   "counts": {
+    "FL": 5,
+    "NC": 1,
+    "SC": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "red-lizardfish": {
+   "sci": "Synodus synodus",
+   "gbifKey": 5212691,
+   "gbifName": "Synodus synodus (Linnaeus, 1758)",
+   "records": 62,
+   "counts": {
+    "AL": 2,
+    "FL": 31,
+    "GA": 1,
+    "NC": 32,
+    "SC": 2,
+    "TX": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "NC"
+   ],
+   "regions": [
+    "FL",
+    "NC"
+   ]
+  },
+  "reef-squirrelfish": {
+   "sci": "Sargocentron coruscum",
+   "gbifKey": 2356835,
+   "gbifName": "Sargocentron coruscum (Poey, 1860)",
+   "records": 88,
+   "counts": {
+    "FL": 86
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "TX"
+   ]
+  },
+  "yellow-goatfish": {
+   "sci": "Mulloidichthys martinicus",
+   "gbifKey": 2396844,
+   "gbifName": "Mulloidichthys martinicus (Cuvier, 1829)",
+   "records": 4568,
+   "counts": {
+    "AL": 11,
+    "FL": 4564,
+    "LA": 4,
+    "MS": 1,
+    "NC": 1,
+    "TX": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "spearfish-remora": {
+   "sci": "Remora brachyptera",
+   "gbifKey": 2375292,
+   "gbifName": "Remora brachyptera (Lowe, 1839)",
+   "records": 58,
+   "counts": {
+    "AL": 2,
+    "CA": 23,
+    "FL": 10,
+    "MA": 1,
+    "NC": 2,
+    "NS": 4,
+    "SC": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "FL",
+    "NS",
+    "SC"
+   ],
+   "regions": [
+    "CA",
+    "FL",
+    "GA",
+    "MA",
+    "NC",
+    "NS",
+    "SC"
+   ]
+  },
+  "littlescale-threadfin": {
+   "sci": "Polydactylus oligodon",
+   "gbifKey": 2393272,
+   "gbifName": "Polydactylus oligodon (Günther, 1860)",
+   "records": 1,
+   "counts": {
+    "FL": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [],
+   "regions": [
+    "FL"
+   ]
+  },
+  "gray-flounder": {
+   "sci": "Etropus rimosus",
+   "gbifKey": 2408958,
+   "gbifName": "Etropus rimosus Goode & Bean, 1885",
+   "records": 94,
+   "counts": {
+    "AL": 14,
+    "FL": 50,
+    "GA": 9,
+    "LA": 10,
+    "MS": 10,
+    "NC": 24,
+    "SC": 17,
+    "TX": 5,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "dusky-flounder": {
+   "sci": "Syacium papillosum",
+   "gbifKey": 2408759,
+   "gbifName": "Syacium papillosum (Linnaeus, 1758)",
+   "records": 769,
+   "counts": {
+    "AL": 152,
+    "FL": 325,
+    "GA": 37,
+    "LA": 61,
+    "MS": 113,
+    "NC": 315,
+    "SC": 70,
+    "TX": 33,
+    "VA": 10
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "broad-flounder": {
+   "sci": "Paralichthys squamilentus",
+   "gbifKey": 2408871,
+   "gbifName": "Paralichthys squamilentus Jordan & Gilbert, 1882",
+   "records": 170,
+   "counts": {
+    "AL": 38,
+    "FL": 60,
+    "GA": 1,
+    "LA": 40,
+    "MS": 15,
+    "NC": 17,
+    "SC": 7,
+    "TX": 43
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "LA",
+    "MS",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "florida-blenny": {
+   "sci": "Chasmodes saburrae",
+   "gbifKey": 5211359,
+   "gbifName": "Chasmodes saburrae Jordan & Gilbert, 1882",
+   "records": 1022,
+   "counts": {
+    "AL": 20,
+    "FL": 1000,
+    "LA": 15,
+    "MS": 16,
+    "NC": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS"
+   ]
+  },
+  "feather-blenny": {
+   "sci": "Hypsoblennius hentz",
+   "gbifKey": 2395566,
+   "gbifName": "Hypsoblennius hentz (Lesueur, 1825)",
+   "records": 240,
+   "counts": {
+    "AL": 36,
+    "CT": 5,
+    "DE": 16,
+    "FL": 39,
+    "GA": 6,
+    "LA": 36,
+    "MD": 41,
+    "MS": 40,
+    "NC": 43,
+    "NJ": 23,
+    "NS": 2,
+    "NY": 16,
+    "PE": 1,
+    "RI": 1,
+    "SC": 18,
+    "TX": 57,
+    "VA": 36
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NS",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "sergeant-major": {
+   "sci": "Abudefduf saxatilis",
+   "gbifKey": 2398623,
+   "gbifName": "Abudefduf saxatilis (Linnaeus, 1758)",
+   "records": 18799,
+   "counts": {
+    "AL": 3,
+    "FL": 18670,
+    "GA": 3,
+    "HI": 2,
+    "LA": 5,
+    "MS": 2,
+    "NC": 38,
+    "TX": 75
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "GA",
+    "NC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "GA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "yellowtail-damselfish": {
+   "sci": "Microspathodon chrysurus",
+   "gbifKey": 2398749,
+   "gbifName": "Microspathodon chrysurus (Cuvier, 1830)",
+   "records": 7438,
+   "counts": {
+    "FL": 7440
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "beaugregory": {
+   "sci": "Stegastes leucostictus",
+   "gbifKey": 2398903,
+   "gbifName": "Stegastes leucostictus (Müller & Troschel, 1848)",
+   "records": 8921,
+   "counts": {
+    "FL": 8915,
+    "LA": 7
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "LA"
+   ],
+   "regions": [
+    "FL",
+    "LA"
+   ]
+  },
+  "threespot-damselfish": {
+   "sci": "Stegastes planifrons",
+   "gbifKey": 2398894,
+   "gbifName": "Stegastes planifrons (Cuvier, 1830)",
+   "records": 14130,
+   "counts": {
+    "FL": 14124,
+    "NC": 1,
+    "TX": 6
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "TX"
+   ],
+   "regions": [
+    "FL",
+    "TX"
+   ]
+  },
+  "queen-angelfish": {
+   "sci": "Holacanthus ciliaris",
+   "gbifKey": 5211452,
+   "gbifName": "Holacanthus ciliaris (Linnaeus, 1758)",
+   "records": 8651,
+   "counts": {
+    "FL": 8641,
+    "GA": 2,
+    "NC": 7,
+    "NJ": 1,
+    "SC": 3,
+    "TX": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "NC",
+    "SC"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "NC",
+    "SC"
+   ]
+  },
+  "ocean-surgeon": {
+   "sci": "Acanthurus tractus",
+   "gbifKey": 5209214,
+   "gbifName": "Acanthurus randalli Briggs & Caldwell, 1957",
+   "records": 6,
+   "counts": {
+    "FL": 6
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "bridled-burrfish": {
+   "sci": "Chilomycterus antennatus",
+   "gbifKey": 2406491,
+   "gbifName": "Chilomycterus antennatus (Cuvier, 1816)",
+   "records": 48,
+   "counts": {
+    "FL": 48
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "NC",
+    "SC"
+   ]
+  },
+  "spotfin-burrfish": {
+   "sci": "Chilomycterus reticulatus",
+   "gbifKey": 2406485,
+   "gbifName": "Chilomycterus reticulatus (Linnaeus, 1758)",
+   "records": 41,
+   "counts": {
+    "AL": 1,
+    "CA": 2,
+    "DE": 1,
+    "FL": 21,
+    "GA": 1,
+    "HI": 7,
+    "MD": 1,
+    "NC": 6,
+    "SC": 2,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "HI",
+    "NC"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "HI",
+    "NC",
+    "SC"
+   ]
+  },
+  "blunthead-puffer": {
+   "sci": "Sphoeroides pachygaster",
+   "gbifKey": 2407845,
+   "gbifName": "Sphoeroides pachygaster (Müller & Troschel, 1848)",
+   "records": 86,
+   "counts": {
+    "AL": 2,
+    "FL": 9,
+    "HI": 38,
+    "LA": 2,
+    "MA": 1,
+    "MD": 1,
+    "ME": 1,
+    "NB": 2,
+    "NC": 9,
+    "NL": 1,
+    "NS": 3,
+    "NY": 1,
+    "TX": 5,
+    "VA": 4
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "HI",
+    "NC",
+    "NS",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "DE",
+    "FL",
+    "GA",
+    "HI",
+    "LA",
+    "MD",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "dotterel-filefish": {
+   "sci": "Aluterus heudelotii",
+   "gbifKey": 2406739,
+   "gbifName": "Aluterus heudelotii Hollard, 1855",
+   "records": 142,
+   "counts": {
+    "CT": 2,
+    "FL": 16,
+    "GA": 3,
+    "LA": 2,
+    "NC": 103,
+    "NJ": 3,
+    "NY": 2,
+    "RI": 1,
+    "SC": 6,
+    "TX": 6,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "GA",
+    "NC",
+    "NJ",
+    "SC",
+    "TX"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NY",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "fringed-filefish": {
+   "sci": "Monacanthus ciliatus",
+   "gbifKey": 2406871,
+   "gbifName": "Monacanthus ciliatus (Mitchill, 1818)",
+   "records": 293,
+   "counts": {
+    "AL": 2,
+    "CT": 2,
+    "FL": 205,
+    "GA": 2,
+    "LA": 5,
+    "MA": 1,
+    "MS": 2,
+    "NC": 54,
+    "NY": 2,
+    "RI": 1,
+    "SC": 1,
+    "TX": 14,
+    "VA": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "LA",
+    "NC",
+    "TX",
+    "VA"
+   ],
+   "regions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "rough-triggerfish": {
+   "sci": "Canthidermis maculata",
+   "gbifKey": 2407067,
+   "gbifName": "Canthidermis maculata (Bloch, 1786)",
+   "records": 71,
+   "counts": {
+    "AL": 4,
+    "FL": 16,
+    "HI": 2,
+    "LA": 3,
+    "MS": 4,
+    "NC": 22,
+    "TX": 13
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "NC",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "DE",
+    "FL",
+    "GA",
+    "LA",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "NY",
+    "SC",
+    "TX",
+    "VA"
+   ]
+  },
+  "sargassum-triggerfish": {
+   "sci": "Xanthichthys ringens",
+   "gbifKey": 2407041,
+   "gbifName": "Xanthichthys ringens (Linnaeus, 1758)",
+   "records": 20,
+   "counts": {
+    "HI": 1,
+    "NC": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [],
+   "regions": [
+    "FL",
+    "GA",
+    "NC",
+    "SC"
+   ]
+  },
+  "blackear-wrasse": {
+   "sci": "Halichoeres poeyi",
+   "gbifKey": 2384275,
+   "gbifName": "Halichoeres poeyi (Steindachner, 1867)",
+   "records": 4192,
+   "counts": {
+    "FL": 4190,
+    "NC": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "GA"
+   ]
+  },
+  "blue-parrotfish": {
+   "sci": "Scarus coeruleus",
+   "gbifKey": 9811485,
+   "gbifName": "Scarus coeruleus (Edwards, 1771)",
+   "records": 4804,
+   "counts": {
+    "FL": 4805
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "MD",
+    "NC",
+    "SC",
+    "VA"
+   ]
+  },
+  "mutton-hamlet": {
+   "sci": "Alphestes afer",
+   "gbifKey": 2387797,
+   "gbifName": "Alphestes afer (Bloch, 1793)",
+   "records": 26,
+   "counts": {
+    "FL": 26
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "FL"
+   ]
+  },
+  "yellowtail-bass": {
+   "sci": "Bathyanthias mexicanus",
+   "gbifKey": 2387514,
+   "gbifName": "Bathyanthias mexicanus (Schultz, 1958)",
+   "records": 63,
+   "counts": {
+    "AL": 11,
+    "FL": 26,
+    "LA": 13,
+    "MS": 2,
+    "NY": 1,
+    "TX": 23
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AL",
+    "FL",
+    "LA",
+    "TX"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "LA",
+    "MS",
+    "TX"
+   ]
+  },
+  "greater-soapfish": {
+   "sci": "Rypticus saponaceus",
+   "gbifKey": 2387710,
+   "gbifName": "Rypticus saponaceus (Bloch & Schneider, 1801)",
+   "records": 167,
+   "counts": {
+    "AL": 5,
+    "FL": 155,
+    "LA": 6,
+    "MS": 5,
+    "NC": 1,
+    "TX": 7
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL",
+    "TX"
+   ],
+   "regions": [
+    "FL",
+    "GA",
+    "NC",
+    "SC",
+    "TX"
+   ]
+  },
+  "smallmouth-grunt": {
+   "sci": "Brachygenys chrysargyrea",
+   "gbifKey": 2382524,
+   "gbifName": "Haemulon chrysargyreum Günther, 1859",
+   "records": 3513,
+   "counts": {
+    "FL": 3515
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "FL"
+   ],
+   "regions": [
+    "AL",
+    "FL",
+    "MS"
+   ]
+  },
+  "wrymouth": {
+   "sci": "Cryptacanthodes maculatus",
+   "gbifKey": 2387415,
+   "gbifName": "Cryptacanthodes maculatus Storer, 1839",
+   "records": 2477,
+   "counts": {
+    "CT": 6,
+    "MA": 335,
+    "MD": 1,
+    "ME": 936,
+    "NB": 262,
+    "NC": 5,
+    "NH": 206,
+    "NJ": 7,
+    "NL": 246,
+    "NS": 1144,
+    "NY": 13,
+    "PE": 42,
+    "QC": 373,
+    "RI": 63,
+    "SC": 1,
+    "VA": 4
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "MA",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI"
+   ],
+   "regions": [
+    "CT",
+    "MA",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI"
+   ]
+  },
+  "atlantic-silverside": {
+   "sci": "Menidia menidia",
+   "gbifKey": 2412304,
+   "gbifName": "Menidia menidia (Linnaeus, 1766)",
+   "records": 8514,
+   "counts": {
+    "AL": 2,
+    "CT": 807,
+    "DE": 515,
+    "FL": 136,
+    "GA": 142,
+    "MA": 516,
+    "MD": 771,
+    "ME": 349,
+    "MS": 2,
+    "NB": 3888,
+    "NC": 352,
+    "NH": 83,
+    "NJ": 863,
+    "NL": 22,
+    "NS": 5206,
+    "NY": 964,
+    "PE": 4564,
+    "QC": 3116,
+    "RI": 541,
+    "SC": 96,
+    "VA": 497
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "barndoor-skate": {
+   "sci": "Dipturus laevis",
+   "gbifKey": 2420230,
+   "gbifName": "Dipturus laevis (Mitchill, 1818)",
+   "records": 4441,
+   "counts": {
+    "CT": 72,
+    "FL": 1,
+    "MA": 215,
+    "ME": 628,
+    "NB": 88,
+    "NC": 2,
+    "NH": 27,
+    "NJ": 4,
+    "NL": 32,
+    "NS": 874,
+    "NY": 131,
+    "QC": 40,
+    "RI": 109,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "MA",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "QC",
+    "RI"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "QC",
+    "RI",
+    "VA"
+   ]
+  },
+  "smooth-skate": {
+   "sci": "Malacoraja senta",
+   "gbifKey": 2419827,
+   "gbifName": "Malacoraja senta (Garman, 1885)",
+   "records": 31705,
+   "counts": {
+    "CT": 4,
+    "DE": 1,
+    "KS": 1,
+    "MA": 1051,
+    "MB": 43,
+    "MD": 2,
+    "ME": 8124,
+    "NB": 4654,
+    "NC": 3,
+    "NH": 455,
+    "NJ": 8,
+    "NL": 4636,
+    "NS": 15420,
+    "NY": 7,
+    "PE": 23,
+    "QC": 6419,
+    "RI": 40,
+    "VA": 8
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "MA",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "thorny-skate": {
+   "sci": "Amblyraja radiata",
+   "gbifKey": 2420446,
+   "gbifName": "Amblyraja radiata (Donovan, 1808)",
+   "records": 123779,
+   "counts": {
+    "CT": 5,
+    "DE": 1,
+    "FL": 2,
+    "IN": 1,
+    "MA": 3199,
+    "MB": 35,
+    "MD": 2,
+    "ME": 12500,
+    "NB": 8868,
+    "NC": 6,
+    "NH": 1525,
+    "NJ": 5,
+    "NL": 13691,
+    "NS": 54164,
+    "NY": 19,
+    "PE": 627,
+    "QC": 14242,
+    "RI": 257,
+    "VA": 12
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "MA",
+    "MB",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "MA",
+    "MB",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NU",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA"
+   ]
+  },
+  "sea-lamprey": {
+   "sci": "Petromyzon marinus",
+   "gbifKey": 8236498,
+   "gbifName": "Petromyzon marinus Linnaeus, 1758",
+   "records": 4118,
+   "counts": {
+    "AR": 3,
+    "CT": 60,
+    "DC": 3,
+    "DE": 86,
+    "IL": 10,
+    "IN": 4,
+    "MA": 49,
+    "MD": 105,
+    "ME": 152,
+    "MI": 268,
+    "MN": 7,
+    "NB": 75,
+    "NC": 59,
+    "NH": 14,
+    "NJ": 135,
+    "NL": 3,
+    "NS": 165,
+    "NY": 330,
+    "OH": 44,
+    "ON": 728,
+    "PA": 3,
+    "PE": 7,
+    "QC": 32,
+    "RI": 36,
+    "SC": 8,
+    "VA": 32,
+    "VT": 67,
+    "WI": 20
+   },
+   "nasEstablished": [
+    "IL",
+    "IN",
+    "MI",
+    "MN",
+    "NY",
+    "OH",
+    "PA",
+    "WI"
+   ],
+   "gbifRegions": [
+    "CT",
+    "DC",
+    "DE",
+    "IL",
+    "IN",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "OH",
+    "ON",
+    "PA",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA",
+    "VT",
+    "WI"
+   ],
+   "regions": [
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "OH",
+    "ON",
+    "PA",
+    "PE",
+    "QC",
+    "RI",
+    "SC",
+    "VA",
+    "VT",
+    "WI"
+   ]
+  },
+  "black-dogfish": {
+   "sci": "Centroscyllium fabricii",
+   "gbifKey": 2421020,
+   "gbifName": "Centroscyllium fabricii (Reinhardt, 1825)",
+   "records": 14120,
+   "counts": {
+    "MD": 7,
+    "NB": 5,
+    "NC": 54,
+    "NJ": 2,
+    "NL": 2860,
+    "NS": 3411,
+    "NY": 6,
+    "PE": 3,
+    "QC": 3344,
+    "VA": 46
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "MD",
+    "NB",
+    "NC",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "VA"
+   ],
+   "regions": [
+    "DE",
+    "MA",
+    "MD",
+    "NB",
+    "NC",
+    "NJ",
+    "NL",
+    "NS",
+    "NU",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ]
+  },
+  "spinytail-skate": {
+   "sci": "Bathyraja spinicauda",
+   "gbifKey": 2420305,
+   "gbifName": "Bathyraja spinicauda (Jensen, 1914)",
+   "records": 1225,
+   "counts": {
+    "BC": 1,
+    "MB": 1,
+    "ME": 2,
+    "NB": 2,
+    "NL": 470,
+    "NS": 52,
+    "QC": 181,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "NL",
+    "NS",
+    "QC"
+   ],
+   "regions": [
+    "MA",
+    "NL",
+    "NS",
+    "NU",
+    "QC"
+   ]
+  },
+  "american-sand-lance": {
+   "sci": "Ammodytes americanus",
+   "gbifKey": 2389998,
+   "gbifName": "Ammodytes americanus DeKay, 1842",
+   "records": 1070,
+   "counts": {
+    "CT": 27,
+    "DE": 25,
+    "MA": 76,
+    "MD": 28,
+    "ME": 101,
+    "NB": 73,
+    "NC": 6,
+    "NH": 51,
+    "NJ": 45,
+    "NL": 29,
+    "NS": 718,
+    "NY": 36,
+    "ON": 1,
+    "PE": 62,
+    "QC": 126,
+    "RI": 30,
+    "VA": 13
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ]
+  },
+  "golden-redfish": {
+   "sci": "Sebastes norvegicus",
+   "gbifKey": 9787268,
+   "gbifName": "Sebastes norvegicus (Ascanius, 1772)",
+   "records": 534,
+   "counts": {
+    "MA": 8,
+    "ME": 17,
+    "NB": 28,
+    "NH": 6,
+    "NL": 129,
+    "NS": 111,
+    "PE": 5,
+    "QC": 97,
+    "RI": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "MA",
+    "ME",
+    "NB",
+    "NH",
+    "NL",
+    "NS",
+    "PE",
+    "QC"
+   ],
+   "regions": [
+    "MA",
+    "ME",
+    "NB",
+    "NH",
+    "NL",
+    "NS",
+    "PE",
+    "QC"
+   ]
+  },
+  "grubby": {
+   "sci": "Myoxocephalus aenaeus",
+   "gbifKey": 2333799,
+   "gbifName": "Myoxocephalus aenaeus (Mitchill, 1814)",
+   "records": 2397,
+   "counts": {
+    "CT": 34,
+    "DE": 10,
+    "MA": 202,
+    "MD": 11,
+    "ME": 142,
+    "NB": 802,
+    "NC": 2,
+    "NH": 28,
+    "NJ": 28,
+    "NL": 39,
+    "NS": 1356,
+    "NY": 45,
+    "PE": 284,
+    "QC": 297,
+    "RI": 58,
+    "VA": 3
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ]
+  },
+  "shorthorn-sculpin": {
+   "sci": "Myoxocephalus scorpius",
+   "gbifKey": 2333785,
+   "gbifName": "Myoxocephalus scorpius (Linnaeus, 1758)",
+   "records": 783282,
+   "counts": {
+    "AK": 1344,
+    "BC": 3,
+    "CT": 3,
+    "MA": 41,
+    "MB": 5,
+    "ME": 775812,
+    "NB": 776075,
+    "NH": 30,
+    "NJ": 1,
+    "NL": 1820,
+    "NS": 777903,
+    "NT": 31,
+    "NU": 153,
+    "NY": 3,
+    "ON": 2,
+    "PE": 574,
+    "QC": 1979,
+    "RI": 6,
+    "YT": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "CT",
+    "MA",
+    "MB",
+    "ME",
+    "NB",
+    "NH",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "NY",
+    "PE",
+    "QC",
+    "RI"
+   ],
+   "regions": [
+    "AK",
+    "CT",
+    "MA",
+    "MB",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "YT"
+   ]
+  },
+  "deepwater-redfish": {
+   "sci": "Sebastes mentella",
+   "gbifKey": 2335427,
+   "gbifName": "Sebastes mentella Travin, 1951",
+   "records": 2157,
+   "counts": {
+    "ME": 16,
+    "NB": 16,
+    "NC": 4,
+    "NL": 32,
+    "NS": 132,
+    "QC": 37,
+    "VA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "QC"
+   ],
+   "regions": [
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "QC"
+   ]
+  },
+  "smooth-flounder": {
+   "sci": "Liopsetta putnami",
+   "gbifKey": 5213985,
+   "gbifName": "Liopsetta putnami (Gill, 1864)",
+   "records": 3460,
+   "counts": {
+    "CT": 1,
+    "MA": 2,
+    "ME": 20,
+    "NB": 2623,
+    "NH": 1,
+    "NL": 6,
+    "NS": 2946,
+    "NU": 2,
+    "NY": 1,
+    "PE": 2626,
+    "QC": 2550,
+    "RI": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "PE",
+    "QC"
+   ],
+   "regions": [
+    "MA",
+    "ME",
+    "NB",
+    "NH",
+    "NL",
+    "NS",
+    "PE",
+    "QC",
+    "RI"
+   ]
+  },
+  "lumpfish": {
+   "sci": "Cyclopterus lumpus",
+   "gbifKey": 5962255,
+   "gbifName": "Cyclopterus lumpus Linnaeus, 1758",
+   "records": 9235,
+   "counts": {
+    "AL": 1,
+    "CT": 7,
+    "DE": 1,
+    "FL": 1,
+    "LA": 1,
+    "MA": 345,
+    "MB": 17,
+    "MD": 1,
+    "ME": 1506,
+    "MI": 1,
+    "MS": 1,
+    "NB": 938,
+    "NC": 2,
+    "NH": 231,
+    "NJ": 2,
+    "NL": 3448,
+    "NS": 1874,
+    "NU": 3,
+    "NY": 7,
+    "PE": 98,
+    "QC": 3046,
+    "RI": 21,
+    "TX": 1,
+    "VA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "MA",
+    "MB",
+    "ME",
+    "NB",
+    "NH",
+    "NL",
+    "NS",
+    "NU",
+    "NY",
+    "PE",
+    "QC",
+    "RI"
+   ],
+   "regions": [
+    "CT",
+    "MA",
+    "MB",
+    "ME",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NU",
+    "NY",
+    "ON",
+    "PE",
+    "QC",
+    "RI"
+   ]
+  },
+  "northern-sand-lance": {
+   "sci": "Ammodytes dubius",
+   "gbifKey": 2389990,
+   "gbifName": "Ammodytes dubius Reinhardt, 1837",
+   "records": 41618,
+   "counts": {
+    "CT": 665,
+    "DE": 558,
+    "MA": 1576,
+    "MD": 695,
+    "ME": 403,
+    "NB": 335,
+    "NC": 219,
+    "NH": 186,
+    "NJ": 1165,
+    "NL": 841,
+    "NS": 20521,
+    "NU": 1,
+    "NY": 994,
+    "PE": 188,
+    "QC": 325,
+    "RI": 551,
+    "VA": 590
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ],
+   "regions": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NU",
+    "NY",
+    "PE",
+    "QC",
+    "RI",
+    "VA"
+   ]
+  },
+  "atlantic-hookear-sculpin": {
+   "sci": "Artediellus atlanticus",
+   "gbifKey": 2334289,
+   "gbifName": "Artediellus atlanticus Jordan & Evermann, 1898",
+   "records": 4000,
+   "counts": {
+    "AK": 3,
+    "MA": 6,
+    "MB": 1,
+    "ME": 70,
+    "NB": 206,
+    "NL": 860,
+    "NS": 1296,
+    "NU": 1,
+    "PE": 16,
+    "QC": 1188
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "MA",
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "PE",
+    "QC"
+   ],
+   "regions": [
+    "MA",
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "PE",
+    "QC"
+   ]
+  },
+  "twohorn-sculpin": {
+   "sci": "Icelus bicornis",
+   "gbifKey": 5201203,
+   "gbifName": "Icelus bicornis (Reinhardt, 1840)",
+   "records": 1164,
+   "counts": {
+    "AK": 67,
+    "BC": 1,
+    "NL": 75,
+    "NS": 67,
+    "NT": 5,
+    "NU": 53,
+    "QC": 117,
+    "WA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "QC"
+   ],
+   "regions": [
+    "AK",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "QC",
+    "YT"
+   ]
+  },
+  "spotted-wolffish": {
+   "sci": "Anarhichas minor",
+   "gbifKey": 2392194,
+   "gbifName": "Anarhichas minor Olafsen, 1772",
+   "records": 4366,
+   "counts": {
+    "ME": 3,
+    "NB": 3,
+    "NL": 1678,
+    "NS": 81,
+    "QC": 519
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "QC"
+   ],
+   "regions": [
+    "ME",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "QC"
+   ]
+  },
+  "sandpaper-skate": {
+   "sci": "Bathyraja kincaidii",
+   "gbifKey": null,
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "kamchatka-flounder": {
+   "sci": "Atheresthes evermanni",
+   "gbifKey": 2409095,
+   "gbifName": "Atheresthes evermanni Jordan & Starks, 1904",
+   "records": 7743,
+   "counts": {
+    "AK": 4174,
+    "CA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK"
+   ],
+   "regions": [
+    "AK"
+   ]
+  },
+  "yellowfin-sole": {
+   "sci": "Limanda aspera",
+   "gbifKey": 5213950,
+   "gbifName": "Limanda aspera (Pallas, 1814)",
+   "records": 8303,
+   "counts": {
+    "AK": 7023,
+    "BC": 295,
+    "ON": 2,
+    "WA": 6
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC"
+   ],
+   "regions": [
+    "AK",
+    "BC"
+   ]
+  },
+  "northern-clingfish": {
+   "sci": "Gobiesox maeandricus",
+   "gbifKey": 2411287,
+   "gbifName": "Gobiesox maeandricus (Girard, 1858)",
+   "records": 35201,
+   "counts": {
+    "AK": 35,
+    "BC": 489,
+    "CA": 34059,
+    "OR": 726,
+    "WA": 361
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "coastrange-sculpin": {
+   "sci": "Cottus aleuticus",
+   "gbifKey": 2334078,
+   "gbifName": "Cottus aleuticus Gilbert, 1896",
+   "records": 1220,
+   "counts": {
+    "AK": 214,
+    "BC": 297,
+    "CA": 115,
+    "KS": 1,
+    "OR": 128,
+    "WA": 444
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "sailfin-sculpin": {
+   "sci": "Nautichthys oculofasciatus",
+   "gbifKey": 2335124,
+   "gbifName": "Nautichthys oculofasciatus (Girard, 1858)",
+   "records": 581,
+   "counts": {
+    "AK": 84,
+    "BC": 440,
+    "CA": 30,
+    "OR": 1,
+    "WA": 363
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "snake-prickleback": {
+   "sci": "Lumpenus sagitta",
+   "gbifKey": 5211330,
+   "gbifName": "Lumpenus sagitta Wilimovsky, 1956",
+   "records": 2412,
+   "counts": {
+    "AK": 1447,
+    "BC": 1749,
+    "CA": 2,
+    "OR": 26,
+    "WA": 642
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "saddleback-gunnel": {
+   "sci": "Pholis ornata",
+   "gbifKey": 5210410,
+   "gbifName": "Pholis ornata (Girard, 1854)",
+   "records": 500,
+   "counts": {
+    "AK": 4,
+    "BC": 299,
+    "CA": 56,
+    "OR": 49,
+    "WA": 327
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "threespine-stickleback": {
+   "sci": "Gasterosteus aculeatus",
+   "gbifKey": 4286327,
+   "gbifName": "Gasterosteus aculeatus Linnaeus, 1758",
+   "records": 19739,
+   "counts": {
+    "AB": 25,
+    "AK": 2449,
+    "BC": 6291,
+    "CA": 1105,
+    "CT": 59,
+    "DE": 51,
+    "IL": 38,
+    "IN": 2,
+    "MA": 113,
+    "MB": 1,
+    "MD": 54,
+    "ME": 199,
+    "MI": 508,
+    "MN": 34,
+    "NB": 3027,
+    "NC": 1,
+    "NH": 48,
+    "NJ": 63,
+    "NL": 122,
+    "NS": 4469,
+    "NT": 3,
+    "NU": 31,
+    "NY": 1289,
+    "OH": 4,
+    "ON": 295,
+    "OR": 162,
+    "PE": 3664,
+    "QC": 3636,
+    "RI": 71,
+    "VA": 14,
+    "WA": 5452,
+    "WI": 82
+   },
+   "nasEstablished": [
+    "AK",
+    "CA",
+    "IN",
+    "MA",
+    "MI",
+    "MN",
+    "OR",
+    "WI"
+   ],
+   "gbifRegions": [
+    "AB",
+    "AK",
+    "BC",
+    "CA",
+    "CT",
+    "DE",
+    "IL",
+    "IN",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "NB",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "NY",
+    "OH",
+    "ON",
+    "OR",
+    "PE",
+    "QC",
+    "RI",
+    "VA",
+    "WA",
+    "WI"
+   ],
+   "regions": [
+    "AB",
+    "AK",
+    "BC",
+    "CA",
+    "CT",
+    "DE",
+    "IL",
+    "IN",
+    "MA",
+    "MB",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "NB",
+    "NC",
+    "NH",
+    "NJ",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "NY",
+    "OH",
+    "ON",
+    "OR",
+    "PE",
+    "QC",
+    "RI",
+    "VA",
+    "WA",
+    "WI"
+   ]
+  },
+  "tubesnout": {
+   "sci": "Aulorhynchus flavidus",
+   "gbifKey": 2356481,
+   "gbifName": "Aulorhynchus flavidus Gill, 1861",
+   "records": 81191,
+   "counts": {
+    "AK": 56,
+    "BC": 7023,
+    "CA": 73510,
+    "OR": 722,
+    "WA": 538
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "swell-shark": {
+   "sci": "Cephaloscyllium ventriosum",
+   "gbifKey": 2418636,
+   "gbifName": "Cephaloscyllium ventriosum (Garman, 1880)",
+   "records": 71958,
+   "counts": {
+    "CA": 71420,
+    "OR": 717
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "gray-smoothhound": {
+   "sci": "Mustelus californicus",
+   "gbifKey": 2418341,
+   "gbifName": "Mustelus californicus Gill, 1864",
+   "records": 75,
+   "counts": {
+    "CA": 64
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "sicklefin-smoothhound": {
+   "sci": "Mustelus lunulatus",
+   "gbifKey": 2418365,
+   "gbifName": "Mustelus lunulatus Jordan & Gilbert, 1882",
+   "records": 1,
+   "counts": {},
+   "nasEstablished": [],
+   "gbifRegions": [],
+   "regions": [
+    "CA"
+   ]
+  },
+  "thornback": {
+   "sci": "Platyrhinoidis triseriata",
+   "gbifKey": 2418958,
+   "gbifName": "Platyrhinoidis triseriata (Jordan & Gilbert, 1880)",
+   "records": 71684,
+   "counts": {
+    "CA": 71145,
+    "OR": 717
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "banded-guitarfish": {
+   "sci": "Zapteryx exasperata",
+   "gbifKey": 2418986,
+   "gbifName": "Zapteryx exasperata (Jordan & Gilbert, 1880)",
+   "records": 37224,
+   "counts": {
+    "CA": 37223
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "starry-skate": {
+   "sci": "Beringraja stellulata",
+   "gbifKey": 10789185,
+   "gbifName": "Beringraja stellulata (Jordan & Gilbert, 1880)",
+   "records": 4,
+   "counts": {
+    "CA": 4
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "diamond-stingray": {
+   "sci": "Hypanus dipterurus",
+   "gbifKey": 9315241,
+   "gbifName": "Hypanus dipterurus (Jordan & Gilbert, 1880)",
+   "records": 25,
+   "counts": {
+    "CA": 25
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "pelagic-stingray": {
+   "sci": "Pteroplatytrygon violacea",
+   "gbifKey": 2419426,
+   "gbifName": "Pteroplatytrygon violacea (Bonaparte, 1832)",
+   "records": 16,
+   "counts": {
+    "CA": 14,
+    "OR": 1,
+    "WA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "DE",
+    "MA",
+    "MD",
+    "NC",
+    "NJ",
+    "NL",
+    "NS",
+    "NY",
+    "OR",
+    "RI",
+    "TX",
+    "VA",
+    "WA"
+   ]
+  },
+  "california-butterfly-ray": {
+   "sci": "Gymnura marmorata",
+   "gbifKey": 5216224,
+   "gbifName": "Gymnura marmorata (Cooper, 1864)",
+   "records": 45,
+   "counts": {
+    "CA": 45
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "california-moray": {
+   "sci": "Gymnothorax mordax",
+   "gbifKey": 2404017,
+   "gbifName": "Gymnothorax mordax (Ayres, 1859)",
+   "records": 71724,
+   "counts": {
+    "CA": 71191,
+    "OR": 717
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "pacific-worm-eel": {
+   "sci": "Myrophis vafer",
+   "gbifKey": 2404575,
+   "gbifName": "Myrophis vafer Jordan & Gilbert, 1883",
+   "records": 4,
+   "counts": {
+    "CA": 4
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "yellow-snake-eel": {
+   "sci": "Ophichthus zophochir",
+   "gbifKey": 5213175,
+   "gbifName": "Ophichthus zophochir Jordan & Gilbert, 1882",
+   "records": 38,
+   "counts": {
+    "CA": 35
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "deepbody-anchovy": {
+   "sci": "Anchoa compressa",
+   "gbifKey": 2413942,
+   "gbifName": "Anchoa compressa (Girard, 1858)",
+   "records": 125,
+   "counts": {
+    "CA": 117
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "pacific-argentine": {
+   "sci": "Argentina sialis",
+   "gbifKey": 5214451,
+   "gbifName": "Argentina sialis Gilbert, 1890",
+   "records": 1155,
+   "counts": {
+    "BC": 1,
+    "CA": 1166,
+    "FL": 1,
+    "NC": 1,
+    "NS": 1,
+    "OR": 11,
+    "SC": 4,
+    "WA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "OR"
+   ],
+   "regions": [
+    "CA",
+    "OR"
+   ]
+  },
+  "king-of-the-salmon": {
+   "sci": "Trachipterus altivelis",
+   "gbifKey": 2400494,
+   "gbifName": "Trachipterus altivelis Kner, 1859",
+   "records": 1832,
+   "counts": {
+    "AK": 25,
+    "BC": 50,
+    "CA": 1004,
+    "OR": 237,
+    "WA": 98
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "red-brotula": {
+   "sci": "Brosmophycis marginata",
+   "gbifKey": 2346159,
+   "gbifName": "Brosmophycis marginata (Ayres, 1854)",
+   "records": 475,
+   "counts": {
+    "AK": 2,
+    "BC": 98,
+    "CA": 330,
+    "OR": 9,
+    "WA": 95
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "specklefin-midshipman": {
+   "sci": "Porichthys myriaster",
+   "gbifKey": 2350829,
+   "gbifName": "Porichthys myriaster Hubbs & Schultz, 1939",
+   "records": 125,
+   "counts": {
+    "BC": 1,
+    "CA": 116,
+    "WA": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "razorback-scabbardfish": {
+   "sci": "Assurger anzac",
+   "gbifKey": 2389377,
+   "gbifName": "Assurger anzac (Alexander, 1917)",
+   "records": 5,
+   "counts": {
+    "CA": 2
+   },
+   "nasEstablished": [],
+   "gbifRegions": [],
+   "regions": [
+    "CA"
+   ]
+  },
+  "pacific-cutlassfish": {
+   "sci": "Trichiurus nitens",
+   "gbifKey": null,
+   "regions": [
+    "CA"
+   ]
+  },
+  "black-skipjack": {
+   "sci": "Euthynnus lineatus",
+   "gbifKey": 5208567,
+   "gbifName": "Euthynnus lineatus Kishinouye, 1920",
+   "records": 6,
+   "counts": {
+    "CA": 3,
+    "HI": 1,
+    "TX": 1
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "pacific-pompano": {
+   "sci": "Peprilus simillimus",
+   "gbifKey": 2397704,
+   "gbifName": "Peprilus simillimus (Ayres, 1860)",
+   "records": 1055,
+   "counts": {
+    "AK": 1,
+    "BC": 41,
+    "CA": 978,
+    "OR": 10,
+    "TX": 1,
+    "WA": 47
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "yellowfin-goby": {
+   "sci": "Acanthogobius flavimanus",
+   "gbifKey": 2375974,
+   "gbifName": "Acanthogobius flavimanus (Temminck & Schlegel, 1845)",
+   "records": 265,
+   "counts": {
+    "CA": 251
+   },
+   "nasEstablished": [
+    "CA"
+   ],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "arrow-goby": {
+   "sci": "Clevelandia ios",
+   "gbifKey": 5209085,
+   "gbifName": "Clevelandia ios (Jordan & Gilbert, 1882)",
+   "records": 665,
+   "counts": {
+    "BC": 73,
+    "CA": 545,
+    "OR": 8,
+    "WA": 80
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "bay-goby": {
+   "sci": "Lepidogobius lepidus",
+   "gbifKey": 2379182,
+   "gbifName": "Lepidogobius lepidus (Girard, 1858)",
+   "records": 1113,
+   "counts": {
+    "AK": 3,
+    "BC": 484,
+    "CA": 563,
+    "OR": 4,
+    "WA": 106
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "blackeye-goby": {
+   "sci": "Rhinogobiops nicholsii",
+   "gbifKey": 2376636,
+   "gbifName": "Rhinogobiops nicholsii (Bean, 1882)",
+   "records": 12431,
+   "counts": {
+    "AK": 23,
+    "BC": 5566,
+    "CA": 6333,
+    "MB": 1,
+    "OR": 3,
+    "WA": 2186
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "regions": [
+    "AK",
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "chameleon-goby": {
+   "sci": "Tridentiger trigonocephalus",
+   "gbifKey": 2376462,
+   "gbifName": "Tridentiger trigonocephalus (Gill, 1859)",
+   "records": 67,
+   "counts": {
+    "CA": 61
+   },
+   "nasEstablished": [
+    "CA"
+   ],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "green-jack": {
+   "sci": "Caranx caballus",
+   "gbifKey": 2390774,
+   "gbifName": "Caranx caballus Günther, 1868",
+   "records": 11,
+   "counts": {
+    "CA": 9
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "longfin-sanddab": {
+   "sci": "Citharichthys xanthostigma",
+   "gbifKey": 2408742,
+   "gbifName": "Citharichthys xanthostigma Gilbert, 1890",
+   "records": 185,
+   "counts": {
+    "CA": 186
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "bigmouth-sole": {
+   "sci": "Hippoglossina stomata",
+   "gbifKey": 2408800,
+   "gbifName": "Hippoglossina stomata Eigenmann & Eigenmann, 1890",
+   "records": 594,
+   "counts": {
+    "CA": 567
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "arctic-flounder": {
+   "sci": "Liopsetta glacialis",
+   "gbifKey": 2409263,
+   "gbifName": "Liopsetta glacialis (Pallas, 1776)",
+   "records": 729,
+   "counts": {
+    "AK": 623,
+    "NL": 1,
+    "NT": 74,
+    "NU": 15,
+    "YT": 8
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "AK",
+    "NT",
+    "NU",
+    "YT"
+   ],
+   "regions": [
+    "AK",
+    "NL",
+    "NT",
+    "NU",
+    "QC",
+    "YT"
+   ]
+  },
+  "california-needlefish": {
+   "sci": "Strongylura exilis",
+   "gbifKey": 5208040,
+   "gbifName": "Strongylura exilis (Girard, 1854)",
+   "records": 43,
+   "counts": {
+    "CA": 42
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "spotted-kelpfish": {
+   "sci": "Gibbonsia elegans",
+   "gbifKey": 5209313,
+   "gbifName": "Gibbonsia elegans (Cooper, 1864)",
+   "records": 616,
+   "counts": {
+    "CA": 239
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "striped-kelpfish": {
+   "sci": "Gibbonsia metzi",
+   "gbifKey": 5209312,
+   "gbifName": "Gibbonsia metzi Hubbs, 1927",
+   "records": 355,
+   "counts": {
+    "BC": 7,
+    "CA": 325,
+    "OR": 1,
+    "WA": 6
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "BC",
+    "CA",
+    "WA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "crevice-kelpfish": {
+   "sci": "Gibbonsia montereyensis",
+   "gbifKey": 5209308,
+   "gbifName": "Gibbonsia montereyensis Hubbs, 1927",
+   "records": 325,
+   "counts": {
+    "BC": 6,
+    "CA": 300,
+    "OR": 2,
+    "WA": 4
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "BC",
+    "CA",
+    "WA"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "giant-kelpfish": {
+   "sci": "Heterostichus rostratus",
+   "gbifKey": 5209305,
+   "gbifName": "Heterostichus rostratus Girard, 1854",
+   "records": 78432,
+   "counts": {
+    "CA": 77581,
+    "OR": 717
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA",
+    "OR"
+   ],
+   "regions": [
+    "BC",
+    "CA",
+    "OR",
+    "WA"
+   ]
+  },
+  "sarcastic-fringehead": {
+   "sci": "Neoclinus blanchardi",
+   "gbifKey": 2381417,
+   "gbifName": "Neoclinus blanchardi Girard, 1858",
+   "records": 37450,
+   "counts": {
+    "CA": 37443
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "yellowfin-fringehead": {
+   "sci": "Neoclinus stephensae",
+   "gbifKey": 2381426,
+   "gbifName": "Neoclinus stephensae Hubbs, 1953",
+   "records": 202,
+   "counts": {
+    "CA": 115
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "onespot-fringehead": {
+   "sci": "Neoclinus uninotatus",
+   "gbifKey": 2381421,
+   "gbifName": "Neoclinus uninotatus Hubbs, 1953",
+   "records": 55,
+   "counts": {
+    "CA": 46
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "rockpool-blenny": {
+   "sci": "Hypsoblennius gilberti",
+   "gbifKey": 2395535,
+   "gbifName": "Hypsoblennius gilberti (Jordan, 1882)",
+   "records": 539,
+   "counts": {
+    "CA": 550
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
+  },
+  "rainbow-surfperch": {
+   "sci": "Embiotoca caryi",
+   "gbifKey": 2389310,
+   "gbifName": "Embiotoca caryi Agassiz, 1853",
+   "records": 81543,
+   "counts": {
+    "CA": 81001,
+    "OR": 717
+   },
+   "nasEstablished": [],
+   "gbifRegions": [
+    "CA"
+   ],
+   "regions": [
+    "CA"
+   ]
   }
  }
 }
